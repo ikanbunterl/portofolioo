@@ -1,69 +1,114 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Portofolio - Irkham Daffa Fahrezi</title>
-  <link rel="stylesheet" href="style.css">
+  <meta
+    name="description"
+    content="Portofolio Irkham Daffa Fahrezi — siswa SMK yang passionate dalam pengembangan web, desain antarmuka, dan menciptakan pengalaman digital yang menarik."
+  />
+  <link rel="stylesheet" href="style.css" />
 </head>
-<body>
-  <!-- Scroll Progress -->
-  <div id="scroll-progress"></div>
+<body style="overflow: hidden;">
 
-  <!-- Header -->
+  <!-- =====================================================
+       LOADER
+  ====================================================== -->
+  <div class="loader" id="loader">
+    <span class="loader__text">Irkham.dev ✏️</span>
+  </div>
+
+  <!-- =====================================================
+       SCROLL PROGRESS BAR
+  ====================================================== -->
+  <div class="scroll-progress" id="scroll-progress"></div>
+
+  <!-- =====================================================
+       HEADER & NAV
+  ====================================================== -->
   <header class="header">
-    <div class="container nav">
+    <nav class="nav container">
       <a href="#hero" class="nav__logo">Irkham.dev</a>
-      <nav class="nav__menu" id="nav-menu">
+
+      <div class="nav__menu" id="nav-menu">
+        <button class="nav__close" id="nav-close" aria-label="Tutup menu">✕</button>
         <ul class="nav__list">
-          <li><a href="#hero" class="nav__link">Beranda</a></li>
+          <li><a href="#hero" class="nav__link active">Beranda</a></li>
           <li><a href="#about" class="nav__link">Tentang</a></li>
           <li><a href="#skills" class="nav__link">Keahlian</a></li>
           <li><a href="#projects" class="nav__link">Proyek</a></li>
           <li><a href="#gallery" class="nav__link">Galeri</a></li>
           <li><a href="#contact" class="nav__link">Kontak</a></li>
         </ul>
-        <button class="nav__close" id="nav-close">✕</button>
-      </nav>
-      <div class="nav__actions">
-        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Dark Mode">
-          <svg class="theme-icon-sun" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
-          <svg class="theme-icon-moon" style="display: none;" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-        </button>
-        <button class="nav__toggle" id="nav-toggle">☰</button>
       </div>
-    </div>
+
+      <div class="nav__actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Ganti tema">
+          <span class="theme-icon-sun">🌞</span>
+          <span class="theme-icon-moon" style="display: none;">🌙</span>
+        </button>
+        <button class="nav__toggle" id="nav-toggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+      </div>
+    </nav>
   </header>
 
-  <!-- Hero Section -->
+  <!-- Backdrop menu mobile -->
+  <div class="nav-backdrop" id="nav-backdrop"></div>
+
+  <!-- =====================================================
+       HERO + DOODLE CANVAS
+  ====================================================== -->
   <section class="hero" id="hero">
     <canvas id="doodle-canvas"></canvas>
-    <button id="doodle-toggle" class="doodle-toggle-btn">Mode Corat-Coret</button>
-    <div class="hero__content">
+
+    <button
+      class="doodle-toggle-btn"
+      id="doodle-toggle"
+      aria-pressed="false"
+      aria-label="Aktifkan mode corat-coret"
+    >
+      ✏️ Mode Corat-Coret
+    </button>
+
+    <div class="hero__content container">
       <span class="hero__subtitle">Halo, saya</span>
       <h1 class="hero__title">Irkham Daffa Fahrezi</h1>
-      <p class="hero__description">Siswa SMK yang passionate dalam pengembangan web, desain antarmuka, dan menciptakan pengalaman digital yang menarik.</p>
+      <p class="hero__description">
+        Siswa SMK yang passionate dalam pengembangan web, desain antarmuka,
+        dan menciptakan pengalaman digital yang menarik.
+      </p>
       <div class="hero__buttons">
-        <a href="#projects" class="btn btn--primary">Lihat Karya</a>
-        <a href="#contact" class="btn btn--secondary">Hubungi Saya</a>
+        <a href="#projects" class="btn btn--primary">🎨 Lihat Karya</a>
+        <a href="#contact" class="btn btn--secondary">✉️ Hubungi Saya</a>
       </div>
     </div>
   </section>
 
-  <!-- About Section -->
+  <!-- =====================================================
+       ABOUT
+  ====================================================== -->
   <section class="section" id="about">
     <div class="container">
-      <h2 class="section__title">Tentang Saya</h2>
+      <h2 class="section__title fade-in-up">Tentang Saya</h2>
       <div class="about__content fade-in-up">
-        <p>Saya adalah siswa SMK dengan minat besar dalam pengembangan web dan desain antarmuka pengguna. Saya percaya bahwa teknologi yang baik harus mudah digunakan, indah dilihat, dan memberikan nilai nyata. Selalu antusias mempelajari hal baru dan mengubah ide menjadi kenyataan melalui kode.</p>
+        <p>
+          Saya adalah siswa SMK dengan minat besar dalam pengembangan web dan
+          desain antarmuka pengguna. Saya percaya bahwa teknologi yang baik
+          harus mudah digunakan, indah dilihat, dan memberikan nilai nyata.
+          Selalu antusias mempelajari hal baru dan mengubah ide menjadi
+          kenyataan melalui kode.
+        </p>
       </div>
     </div>
   </section>
 
-  <!-- Skills Section -->
+  <!-- =====================================================
+       SKILLS
+  ====================================================== -->
   <section class="section" id="skills">
     <div class="container">
-      <h2 class="section__title">Keahlian</h2>
+      <h2 class="section__title fade-in-up">Keahlian</h2>
       <div class="skills__grid">
         <div class="skill-card">HTML5</div>
         <div class="skill-card">CSS3</div>
@@ -77,110 +122,205 @@
     </div>
   </section>
 
-  <!-- Projects Section -->
+  <!-- =====================================================
+       PROJECTS
+  ====================================================== -->
   <section class="section" id="projects">
     <div class="container">
-      <h2 class="section__title">Proyek Pilihan</h2>
+      <h2 class="section__title fade-in-up">Proyek Pilihan</h2>
       <div class="projects__grid">
-        <!-- Project 1 -->
+
+        <!-- Mafia Game -->
         <div class="project-card">
-          <img src="assets/foto-mafia.png" alt="Mafia Game" class="project-img">
           <h3 class="project-card__title">Mafia Game</h3>
-          <p>Game sosial berbasis web dengan mekanik strategi, deduksi, dan interaksi multiplayer yang dinamis.</p>
+          <p>
+            Game sosial berbasis web dengan mekanik strategi, deduksi, dan
+            interaksi multiplayer yang dinamis.
+          </p>
           <div class="project-card__tags">
-            <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
           </div>
           <div class="project-links">
-            <a href="https://ikanbunterl.github.io/Mafia_game-/" class="project-card__link">Mainkan Sekarang →</a>
-            <a href="https://github.com/ikanbunterl/Mafia_game-" class="project-card__link github-link">Source Code</a>
+            <a href="https://ikanbunterl.github.io/Mafia_game-/" target="_blank" rel="noopener" class="project-card__link">🎮 Mainkan Sekarang</a>
+            <a href="https://github.com/ikanbunterl/Mafia_game-" target="_blank" rel="noopener" class="project-card__link">💻 Source Code</a>
           </div>
         </div>
-        <!-- Project 2 -->
+
+        <!-- Jadwal Pelajaran -->
         <div class="project-card">
-          <img src="assets/foto-pelajaran.png" alt="Jadwal Pelajaran" class="project-img">
           <h3 class="project-card__title">Jadwal Pelajaran</h3>
-          <p>Tools interaktif untuk mengelola dan menampilkan jadwal pelajaran siswa dengan antarmuka yang bersih dan responsif.</p>
+          <p>
+            Tools interaktif untuk mengelola dan menampilkan jadwal pelajaran
+            siswa dengan antarmuka yang bersih dan responsif.
+          </p>
           <div class="project-card__tags">
-            <span class="tag">Python</span><span class="tag">pygetwindow</span><span class="tag">json</span>
+            <span class="tag">Python</span>
+            <span class="tag">pygetwindow</span>
+            <span class="tag">json</span>
           </div>
           <div class="project-links">
-            <a href="https://github.com/ikanbunterl/jadwal-pelajaran" class="project-card__link">Lihat di GitHub →</a>
+            <a href="https://github.com/ikanbunterl/jadwal-pelajaran" target="_blank" rel="noopener" class="project-card__link">📦 Lihat di GitHub</a>
           </div>
         </div>
-        <!-- Project 3 -->
+
+        <!-- RNG Simulator -->
         <div class="project-card">
-          <img src="assets/foto-rng.png" alt="RNG Simulator" class="project-img">
           <h3 class="project-card__title">RNG Simulator</h3>
-          <p>Simulator pembangkit angka acak dengan visual menarik dan opsi kustomisasi untuk berbagai kebutuhan.</p>
+          <p>
+            Simulator pembangkit angka acak dengan visual menarik dan opsi
+            kustomisasi untuk berbagai kebutuhan.
+          </p>
           <div class="project-card__tags">
-            <span class="tag">HTML</span><span class="tag">JavaScript</span><span class="tag">Random API</span>
+            <span class="tag">HTML</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Random API</span>
           </div>
           <div class="project-links">
-            <a href="https://ikanbunterl.github.io/RNG_SIMULATOR/" class="project-card__link">Coba Simulator →</a>
-            <a href="https://github.com/ikanbunterl/RNG_SIMULATOR" class="project-card__link github-link">Source Code</a>
+            <a href="https://ikanbunterl.github.io/RNG_SIMULATOR/" target="_blank" rel="noopener" class="project-card__link">🎲 Coba Simulator</a>
+            <a href="https://github.com/ikanbunterl/RNG_SIMULATOR" target="_blank" rel="noopener" class="project-card__link">💻 Source Code</a>
           </div>
         </div>
-        <!-- Project 4 -->
+
+        <!-- Food Gacha -->
         <div class="project-card">
           <h3 class="project-card__title">Food Gacha</h3>
-          <p>Game gacha bertema kuliner dengan sistem koleksi makanan, mekanik RNG yang seru, dan antarmuka yang colorful.</p>
+          <p>
+            Game gacha bertema kuliner dengan sistem koleksi makanan, mekanik
+            RNG yang seru, dan antarmuka yang colorful.
+          </p>
           <div class="project-card__tags">
-            <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
           </div>
           <div class="project-links">
-            <a href="https://ikanbunterl.github.io/Foodgacha/" class="project-card__link">Mainkan Sekarang →</a>
-            <a href="https://github.com/ikanbunterl/Foodgacha" class="project-card__link github-link">Source Code</a>
+            <a href="https://ikanbunterl.github.io/Foodgacha/" target="_blank" rel="noopener" class="project-card__link">🍜 Mainkan Sekarang</a>
+            <a href="https://github.com/ikanbunterl/Foodgacha" target="_blank" rel="noopener" class="project-card__link">💻 Source Code</a>
           </div>
         </div>
+
+        <!-- ✨ BARU: DoodleLeap -->
+        <div class="project-card">
+          <h3 class="project-card__title">DoodleLeap ✨</h3>
+          <p>
+            Game endless jumper bergaya doodle: tahan & seret untuk menggambar
+            pijakan tinta infinity. Combo bounce, tinta emas, roket pensil,
+            platform rapuh, sampai musuh gunting & penghapus!
+          </p>
+          <div class="project-card__tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Canvas API</span>
+          </div>
+          <div class="project-links">
+            <a href="https://ikanbunterl.github.io/doodle/" target="_blank" rel="noopener" class="project-card__link">🎮 Mainkan Sekarang</a>
+            <a href="https://github.com/ikanbunterl/doodle" target="_blank" rel="noopener" class="project-card__link">💻 Source Code</a>
+          </div>
+        </div>
+
       </div>
     </div>
   </section>
 
-  <!-- Gallery Section -->
+  <!-- =====================================================
+       GALLERY / POLAROID SHOWCASE
+  ====================================================== -->
   <section class="section" id="gallery">
     <div class="container">
-      <h2 class="section__title">Momen & Perjalanan</h2>
-      <div class="bento-grid">
-        <div class="bento-item bento-large">
-          <img src="assets/foto-beach.jpg" alt="Good Times" class="bento-img">
-          <div class="bento-overlay"><span>Good Times</span></div>
-        </div>
-        <div class="bento-item">
-          <img src="assets/foto-cathedral.jpg" alt="Family Time" class="bento-img">
-          <div class="bento-overlay"><span>Family Time</span></div>
-        </div>
-        <div class="bento-item">
-          <img src="assets/foto-group-cafe.jpg" alt="Adventure" class="bento-img">
-          <div class="bento-overlay"><span>Adventure</span></div>
-        </div>
-        <div class="bento-item">
-          <img src="assets/foto-icecream.jpg" alt="Ice Cream" class="bento-img">
-          <div class="bento-overlay"><span>Ice Cream</span></div>
-        </div>
-        <div class="bento-item">
-          <img src="assets/foto-rng2.png" alt="RNG Project 2" class="bento-img">
-          <div class="bento-overlay"><span>RNG Project 2</span></div>
-        </div>
+      <h2 class="section__title fade-in-up">Galeri Karya</h2>
+      <p class="gallery__intro fade-in-up">📸 Klik fotonya buat lihat lebih dekat!</p>
+
+      <div class="polaroid-board">
+
+        <!-- 1. Web Game Mafia -->
+        <figure class="polaroid">
+          <img src="assets/foto-mafia.png" alt="Screenshot Web Game Mafia" class="polaroid__img" loading="lazy" />
+          <figcaption class="polaroid__caption">
+            <h3 class="polaroid__title">Web Game Mafia</h3>
+            <p class="polaroid__desc">Seru-seruan bikin game strategi & deduksi full JavaScript.</p>
+            <a class="polaroid__link" href="https://ikanbunterl.github.io/Mafia_game-/" target="_blank" rel="noopener">🎮 Coba Langsung</a>
+          </figcaption>
+        </figure>
+
+        <!-- 2. Jadwal Pelajaran Interaktif -->
+        <figure class="polaroid">
+          <img src="assets/foto-pelajaran.png" alt="Screenshot Jadwal Pelajaran Interaktif" class="polaroid__img" loading="lazy" />
+          <figcaption class="polaroid__caption">
+            <h3 class="polaroid__title">Jadwal Pelajaran Interaktif</h3>
+            <p class="polaroid__desc">UI clean & fungsional buat kebutuhan sehari-hari siswa.</p>
+            <a class="polaroid__link" href="https://github.com/ikanbunterl/jadwal-pelajaran" target="_blank" rel="noopener">💻 Source Code</a>
+          </figcaption>
+        </figure>
+
+        <!-- 3. RNG Simulator -->
+        <figure class="polaroid">
+          <img src="assets/foto-rng.png" alt="Screenshot RNG Simulator" class="polaroid__img" loading="lazy" />
+          <figcaption class="polaroid__caption">
+            <h3 class="polaroid__title">Sistem Gacha / RNG</h3>
+            <p class="polaroid__desc">Eksplorasi konsep randomness & probabilitas di coding.</p>
+            <a class="polaroid__link" href="https://ikanbunterl.github.io/RNG_SIMULATOR/" target="_blank" rel="noopener">🎲 Coba Langsung</a>
+          </figcaption>
+        </figure>
+
+        <!-- 4. Food Gacha -->
+        <figure class="polaroid">
+          <img src="assets/foto-rng2.png" alt="Screenshot Food Gacha" class="polaroid__img" loading="lazy" />
+          <figcaption class="polaroid__caption">
+            <h3 class="polaroid__title">Food Gacha</h3>
+            <p class="polaroid__desc">Gacha kuliner colorful — RNG + koleksi makanan biar makin seru.</p>
+            <a class="polaroid__link" href="https://ikanbunterl.github.io/Foodgacha/" target="_blank" rel="noopener">🍜 Coba Langsung</a>
+          </figcaption>
+        </figure>
+
+        <!-- 5. Eksplorasi Dark Theme -->
+        <figure class="polaroid">
+          <img src="assets/foto-doodle.png" alt="Screenshot mode gelap portofolio" class="polaroid__img" loading="lazy" />
+          <figcaption class="polaroid__caption">
+            <h3 class="polaroid__title">Eksplorasi Dark Theme</h3>
+            <p class="polaroid__desc">Eksperimen vibe papan tulis & mode gelap di web ini.</p>
+            <a class="polaroid__link" href="https://ikanbunterl.github.io/" target="_blank" rel="noopener">🌙 Lihat Live</a>
+          </figcaption>
+        </figure>
+
       </div>
     </div>
   </section>
 
-  <!-- Contact Section -->
+  <!-- =====================================================
+       LIGHTBOX
+  ====================================================== -->
+  <div class="lightbox" id="lightbox">
+    <span class="lightbox-close">&times;</span>
+    <img class="lightbox-content" id="lightbox-img" src="" alt="" />
+    <div class="lightbox-caption" id="lightbox-caption"></div>
+  </div>
+
+  <!-- =====================================================
+       CONTACT
+  ====================================================== -->
   <section class="section" id="contact">
     <div class="container">
-      <h2 class="section__title">Hubungi Saya</h2>
+      <h2 class="section__title fade-in-up">Hubungi Saya</h2>
       <div class="contact__content fade-in-up">
-        <p>Tertarik berkolaborasi, punya pertanyaan, atau sekadar ingin menyapa? Saya selalu terbuka untuk diskusi!</p>
+        <p>
+          Tertarik berkolaborasi, punya pertanyaan, atau sekadar ingin
+          menyapa? Saya selalu terbuka untuk diskusi!
+        </p>
         <div class="social-links">
-          <a href="mailto:email@irkhamdaffa74.com">Kirim Email</a>
-          <a href="https://github.com/ikanbunterl">GitHub</a>
-          <a href="https://www.instagram.com/someoneajahhh/">Instagram</a>
+          <a href="mailto:email@irkhamdaffa74.com">📧 Kirim Email</a>
+          <a href="https://github.com/ikanbunterl" target="_blank" rel="noopener">🐙 GitHub</a>
+          <a href="https://www.instagram.com/someoneajahhh/" target="_blank" rel="noopener">📸 Instagram</a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Footer -->
+  <!-- =====================================================
+       FOOTER
+  ====================================================== -->
   <footer class="footer">
     <div class="container">
       <p>© <span id="year"></span> Irkham Daffa Fahrezi. Dibuat dengan cinta dan kopi.</p>
@@ -188,21 +328,8 @@
     </div>
   </footer>
 
-  <!-- Lightbox -->
-  <div class="lightbox" id="lightbox">
-    <span class="lightbox-close">&times;</span>
-    <img class="lightbox-content" id="lightbox-img" alt="Gallery Image">
-    <div id="lightbox-caption"></div>
-  </div>
-
-  <!-- Back to Top -->
-  <button id="back-to-top" aria-label="Back to top">
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg>
-  </button>
-
-  <!-- Doodle Decoration (CSS Only Star/Arrow) -->
-  <div class="ui-doodle ui-doodle-1">★</div>
-  <div class="ui-doodle ui-doodle-2">↷</div>
+  <!-- Back to top -->
+  <button class="back-to-top" id="back-to-top" aria-label="Kembali ke atas">↑</button>
 
   <script src="script.js"></script>
 </body>
