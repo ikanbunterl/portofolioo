@@ -1,1064 +1,327 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" data-theme="dark" data-motion="full">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>Irkham Daffa Fahrezi — Buku Sketsa | Web &amp; Game Developer</title>
-<meta name="description" content="Portofolio interaktif Irkham Daffa Fahrezi — siswa SMK yang menggambar web dengan kode, desain, dan sedikit tinta. Game, web app, dan UI/UX." />
-<meta name="author" content="Irkham Daffa Fahrezi" />
-<meta name="keywords" content="Irkham Daffa Fahrezi, portofolio, web developer, game developer, UI UX, SMK, HTML CSS JavaScript, Indonesia" />
-<meta name="robots" content="index,follow" />
-<meta name="color-scheme" content="light dark" />
-<meta name="theme-color" content="#f4ecd8" id="theme-color" />
-<meta name="mobile-web-app-capable" content="yes" />
-<meta name="apple-mobile-web-app-capable" content="yes" />
-<meta name="apple-mobile-web-app-status-bar-style" content="default" />
-<meta name="apple-mobile-web-app-title" content="Irkham.dev" />
-<link rel="canonical" href="https://ikanbunterl.github.io/portofolioo/" />
-<link rel="alternate" hreflang="id" href="https://ikanbunterl.github.io/portofolioo/" />
-<link rel="alternate" hreflang="en" href="https://ikanbunterl.github.io/portofolioo/?lang=en" />
-<link rel="alternate" hreflang="x-default" href="https://ikanbunterl.github.io/portofolioo/" />
-
-<!-- Open Graph / Twitter -->
-<meta property="og:type" content="website" />
-<meta property="og:site_name" content="Irkham.dev — Buku Sketsa" />
-<meta property="og:title" content="Irkham Daffa Fahrezi — Portofolio Buku Sketsa" />
-<meta property="og:description" content="Siswa SMK yang menggambar web dengan kode, desain, dan sedikit tinta. Buka buku proyeknya: game, web app, dan eksperimen UI/UX." />
-<meta property="og:url" content="https://ikanbunterl.github.io/portofolioo/" />
-<meta property="og:image" content="https://ikanbunterl.github.io/portofolioo/assets/img/og-image.jpg" />
-<meta property="og:image:type" content="image/jpeg" />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="Kartu portofolio Irkham Daffa Fahrezi dengan foto pantai dan tangkapan layar proyek" />
-<meta property="og:locale" content="id_ID" />
-<meta property="og:locale:alternate" content="en_US" />
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Irkham Daffa Fahrezi — Portofolio Buku Sketsa" />
-<meta name="twitter:description" content="Siswa SMK yang menggambar web dengan kode, desain, dan sedikit tinta. Game, web app, dan UI/UX." />
-<meta name="twitter:image" content="https://ikanbunterl.github.io/portofolioo/assets/img/og-image.jpg" />
-<meta name="twitter:image:alt" content="Kartu portofolio Irkham Daffa Fahrezi" />
-
-<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png" />
-<link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16.png" />
-<link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png" />
-<link rel="manifest" href="manifest.webmanifest" />
-
-<script>
-/* Terapkan tema & bahasa sebelum cat pertama supaya tidak berkedip. */
-(function () {
-  try {
-    var q = new URLSearchParams(location.search);
-    var savedTheme = localStorage.getItem('theme');
-    var dark = q.get('theme')
-      ? q.get('theme') === 'dark'
-      : (savedTheme ? savedTheme === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches);
-    document.documentElement.classList.toggle('dark-theme', dark);
-    document.documentElement.dataset.theme = dark ? 'dark' : 'light';
-    var lang = q.get('lang') || localStorage.getItem('lang') || 'id';
-    if (lang === 'en') { document.documentElement.lang = 'en'; }
-    var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) { meta.setAttribute('content', dark ? '#141c1a' : '#f4ecd8'); }
-  } catch (e) { /* mode privat / localStorage mati */ }
-})();
-</script>
-
-<link rel="preload" href="assets/fonts/caveat-700.woff2" as="font" type="font/woff2" crossorigin />
-<link rel="preload" href="assets/fonts/patrick-hand-400.woff2" as="font" type="font/woff2" crossorigin />
-<link rel="stylesheet" href="assets/fonts/fonts.css" />
-<link rel="preload" as="image" href="assets/img/portrait-beach-600.webp"
-    imagesrcset="assets/img/portrait-beach-400.webp 400w, assets/img/portrait-beach-600.webp 600w, assets/img/portrait-beach.webp 800w"
-    imagesizes="(max-width: 619px) 262px, (max-width: 979px) 300px, 340px" fetchpriority="high" />
-<noscript><style>.loader{display:none!important}[data-reveal]{opacity:1!important;translate:none!important}</style></noscript>
-<link rel="stylesheet" href="style.css" />
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Irkham Daffa Fahrezi",
-  "alternateName": "Irkham.dev",
-  "url": "https://ikanbunterl.github.io/portofolioo/",
-  "image": "https://ikanbunterl.github.io/portofolioo/assets/img/portrait-beach.webp",
-  "jobTitle": "Web Developer & UI/UX Enthusiast",
-  "description": "Siswa SMK yang membangun antarmuka web interaktif dengan HTML, CSS, JavaScript, dan Canvas API.",
-  "sameAs": [
-    "https://github.com/ikanbunterl",
-    "https://www.instagram.com/someoneajahhh/"
-  ],
-  "knowsAbout": ["HTML", "CSS", "JavaScript", "Python", "UI/UX Design", "Canvas API", "Accessibility"],
-  "mainEntityOfPage": {
-    "@type": "WebSite",
-    "name": "Buku Sketsa — Portofolio Irkham Daffa Fahrezi",
-    "url": "https://ikanbunterl.github.io/portofolioo/"
-  }
-}
-</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0D1117">
+  <meta name="description" content="Portofolio Irkham Daffa Fahrezi — Web & Game Developer.">
+  <title>Irkham Daffa Fahrezi — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a href="#main" class="skip-link">Lewati ke konten utama</a>
 
-<a class="skip-link" href="#main" data-i18n="a11y.skip">Lewati ke konten</a>
-
-<!-- ============ LOADER ============ -->
-<div class="loader" id="loader" aria-hidden="true">
-  <svg class="loader-ink" viewBox="0 0 120 120" width="76" height="76">
-    <circle cx="60" cy="60" r="42" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
-            stroke-dasharray="264" stroke-dashoffset="264" />
-  </svg>
-  <span class="loader-text" data-i18n="loader.text">Membuka buku…</span>
-</div>
-
-<div class="ink-progress" id="ink-progress" aria-hidden="true"></div>
-
-<!-- ============ HEADER ============ -->
-<header class="site-header" id="header">
-  <div class="header-inner">
-    <a href="#hero" class="logo-ink" aria-label="Irkham.dev — beranda">
-      <span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1-4L16.5 4.5l3 3L7 20l-4 1z"/><path d="M14.5 6.5l3 3"/></svg></span>
-      <span class="logo-text">Irkham<span class="logo-dot">.</span>dev</span>
-    </a>
-
-    <nav class="map-nav" id="map-nav" aria-label="Peta halaman" data-i18n-aria="nav.aria">
-      <button class="drawer-close" id="drawer-close" type="button" aria-label="Tutup menu" data-i18n-aria="a11y.close">✕</button>
-      <svg class="map-path" viewBox="0 0 700 60" preserveAspectRatio="none" aria-hidden="true">
-        <path id="map-line" d="M12,30 Q90,8 160,30 T310,30 T460,30 T690,30"
-              fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
-              stroke-dasharray="720" stroke-dashoffset="720" />
-      </svg>
-      <ul class="map-nodes">
-        <li><a href="#hero" data-section="hero" class="is-active" data-i18n="nav.home">Beranda</a></li>
-        <li><a href="#about" data-section="about" data-i18n="nav.about">Tentang</a></li>
-        <li><a href="#skills" data-section="skills" data-i18n="nav.skills">Keahlian</a></li>
-        <li><a href="#projects" data-section="projects" data-i18n="nav.projects">Proyek</a></li>
-        <li><a href="#gallery" data-section="gallery" data-i18n="nav.gallery">Galeri</a></li>
-        <li><a href="#journey" data-section="journey" data-i18n="nav.journey">Perjalanan</a></li>
-        <li><a href="#contact" data-section="contact" data-i18n="nav.contact">Kontak</a></li>
-      </ul>
+  <!-- TOP NAV -->
+  <header class="top-nav">
+    <div class="nav-brand">Irkham.</div>
+    <nav class="nav-links">
+      <a href="#act-about" class="nav-link" data-target="act-about">README.md</a>
+      <a href="#act-1" class="nav-link" data-target="act-1">projects.js</a>
+      <a href="#act-2" class="nav-link" data-target="act-2">skills.json</a>
+      <a href="#act-3" class="nav-link" data-target="act-3">gallery/</a>
+      <a href="#act-4" class="nav-link" data-target="act-4">git-log</a>
+      <a href="#act-5" class="nav-link" data-target="act-5">contact.sh</a>
     </nav>
-
-    <div class="header-actions">
-      <button class="icon-btn lang-toggle" id="lang-toggle" type="button" aria-label="EN — Ganti ke English" data-i18n-aria="a11y.lang">
-        <span class="lang-label">EN</span>
+    <div class="nav-controls">
+      <button id="cmd-toggle" class="control-btn" aria-label="Command Palette (Ctrl+K)">⌘K</button>
+      <button id="xray-toggle" class="control-btn" aria-label="Toggle X-Ray CSS">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3h18v18H3zM3 9h18M9 21V9"/></svg>
       </button>
-      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Aktifkan mode gelap" data-i18n-aria="a11y.theme">
-        <span class="theme-icon-sun" aria-hidden="true">☀</span>
-        <span class="theme-icon-moon" aria-hidden="true" hidden>☾</span>
+      <button id="lang-toggle" class="control-btn" aria-label="Ganti bahasa">
+        <span class="lang-current">ID</span>/<span class="lang-alt">EN</span>
       </button>
-      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="map-nav" data-i18n-aria="a11y.menu">☰</button>
+      <button id="theme-toggle" class="control-btn" aria-label="Ganti tema editor">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+      <button id="motion-toggle" class="control-btn" aria-label="Atur animasi">
+        <span class="motion-indicator"></span>
+      </button>
     </div>
-  </div>
-</header>
-<div class="nav-backdrop" id="nav-backdrop" hidden></div>
+    <div class="nav-progress" aria-hidden="true"></div>
+  </header>
 
-<main id="main">
-
-  <!-- ============ HERO ============ -->
-  <section class="page page-hero" id="hero">
-    <canvas id="doodle-canvas" role="img" aria-label="Kanvas coretan bebas di halaman beranda" data-i18n-aria="a11y.canvas"></canvas>
-
-    <div class="doodle-toolbar" role="toolbar" aria-label="Alat coretan" data-i18n-aria="doodle.toolbarAria">
-      <div class="doodle-main">
-        <button class="tool-btn" id="doodle-toggle" type="button" aria-pressed="false">
-          <span aria-hidden="true">✏️</span><span class="tool-label" data-i18n="doodle.toggle">Coret</span>
-        </button>
-        <button class="tool-btn" id="doodle-undo" type="button" aria-label="Urungkan" data-i18n-aria="doodle.undo" disabled>
-          <span aria-hidden="true">↶</span><span class="tool-label" data-i18n="doodle.undo">Urungkan</span>
-        </button>
-        <button class="tool-btn" id="doodle-redo" type="button" aria-label="Ulangi" data-i18n-aria="doodle.redo" disabled>
-          <span aria-hidden="true">↷</span><span class="tool-label" data-i18n="doodle.redo">Ulangi</span>
-        </button>
-        <button class="tool-btn" id="doodle-save" type="button">
-          <span aria-hidden="true">💾</span><span class="tool-label" data-i18n="doodle.save">Simpan</span>
-        </button>
-        <button class="tool-btn" id="doodle-zen" type="button">
-          <span aria-hidden="true">🧘</span><span class="tool-label" data-i18n="doodle.zen">Zen</span>
-        </button>
-        <button class="tool-btn tool-btn--danger" id="doodle-clear" type="button">
-          <span aria-hidden="true">🗑</span><span class="tool-label" data-i18n="doodle.clear">Hapus</span>
-        </button>
-      </div>
-
-      <div class="doodle-options" id="doodle-options" role="group" aria-label="Tinta dan alat lukis" data-i18n-aria="doodle.optionsAria">
-        <div class="ink-palette" role="group" aria-label="Warna tinta" data-i18n-aria="doodle.inkGroup">
-          <button class="ink-swatch is-active" type="button" data-ink="black" style="--swatch-light:#2b2b2b;--swatch-dark:#f2ead6" aria-label="Tinta hitam" data-i18n-aria="doodle.ink.black" aria-pressed="true"><span aria-hidden="true"></span></button>
-          <button class="ink-swatch" type="button" data-ink="brick" style="--swatch-light:#b23a0c;--swatch-dark:#ff9a6b" aria-label="Merah bata" data-i18n-aria="doodle.ink.brick" aria-pressed="false"><span aria-hidden="true"></span></button>
-          <button class="ink-swatch" type="button" data-ink="navy" style="--swatch-light:#1e3a8a;--swatch-dark:#8ab4ff" aria-label="Biru dongker" data-i18n-aria="doodle.ink.navy" aria-pressed="false"><span aria-hidden="true"></span></button>
-          <button class="ink-swatch" type="button" data-ink="moss" style="--swatch-light:#4d7c0f;--swatch-dark:#a3e635" aria-label="Hijau lumut" data-i18n-aria="doodle.ink.moss" aria-pressed="false"><span aria-hidden="true"></span></button>
-          <button class="ink-swatch" type="button" data-ink="plum" style="--swatch-light:#6b21a8;--swatch-dark:#d8b4fe" aria-label="Ungu tua" data-i18n-aria="doodle.ink.plum" aria-pressed="false"><span aria-hidden="true"></span></button>
-        </div>
-
-        <div class="brush-tools" role="radiogroup" aria-label="Alat lukis" data-i18n-aria="doodle.brushGroup">
-          <button class="brush-tool is-active" type="button" role="radio" aria-checked="true" data-tool="charcoal" data-i18n="doodle.tool.charcoal">Arang</button>
-          <button class="brush-tool" type="button" role="radio" aria-checked="false" data-tool="marker" data-i18n="doodle.tool.marker">Spidol</button>
-          <button class="brush-tool" type="button" role="radio" aria-checked="false" data-tool="water" data-i18n="doodle.tool.water">Kuas air</button>
-          <button class="eraser-toggle" id="doodle-eraser" type="button" aria-pressed="false" data-i18n="doodle.eraser" data-i18n-aria="doodle.eraser">Penghapus</button>
+  <main id="main">
+    <!-- HERO -->
+    <section id="act-0" class="hero-split">
+      <div class="hero-col hero-col-left">
+        <div class="hero-visual">
+          <img src="assets/foto.png" alt="Irkham Daffa Fahrezi" class="hero-img" loading="eager">
+          <div id="coord-tracker" class="coord-tracker" aria-hidden="true">X: 000 / Y: 000</div>
         </div>
       </div>
-    </div>
-
-    <div class="hero-stage">
-      <div class="hero-copy">
-        <p class="hero-kicker" data-i18n="hero.kicker">— buku sketsa No. 01 —</p>
-
-        <h1 class="hero-ink">Irkham <span class="ink-mark">Daffa</span><br />Fahrezi</h1>
-
-        <p class="hero-tagline" data-i18n-html="hero.tagline">
-          Siswa SMK yang menggambar web dengan <em>kode</em>, <em>desain</em>, dan sedikit <em>tinta</em>.
-        </p>
-
-        <p class="status-pill">
-          <span class="status-dot" aria-hidden="true"></span>
-          <span data-i18n="hero.status">Terbuka untuk proyek freelance &amp; magang</span>
-        </p>
+      <div class="hero-col hero-col-right">
+        <span class="status-badge">status: open_to_work</span>
+        <h1 class="hero-name">Irkham Daffa Fahrezi</h1>
+        <p class="hero-role">Siswa SMK · Web & Game Developer</p>
+        <p class="hero-summary">Siswa SMK yang membongkar ide, merakit web, dan menguji game.</p>
+        
+        <!-- Mini Terminal -->
+        <div id="mini-terminal" class="mini-terminal">
+          <div class="terminal-header"><span class="terminal-prompt">>_</span> <span class="terminal-title">bash</span></div>
+          <div id="terminal-output" class="terminal-output"></div>
+          <div class="terminal-input-line">
+            <span class="terminal-prompt">$</span>
+            <input type="text" id="terminal-input" autocomplete="off" spellcheck="false" placeholder="ketik 'help' untuk daftar perintah...">
+          </div>
+        </div>
 
         <div class="hero-cta">
-          <a href="#projects" class="btn-ink btn-ink--primary">📖 <span data-i18n="hero.cta.projects">Buka buku proyek</span></a>
-          <a href="#contact" class="btn-ink btn-ink--ghost">✉️ <span data-i18n="hero.cta.contact">Kirim surat</span></a>
+          <a href="#act-1" class="btn-primary">Lihat Karya</a>
+          <a href="cv.html" class="btn-secondary">Buka CV</a>
         </div>
-
-        <p class="hero-hint hero-hint--fine">
-          <span class="hint-pencil" aria-hidden="true">✏</span>
-          <span data-i18n-html="hero.hint">Gerakkan kursor untuk efek 3D — atau tekan <em>Coret</em> untuk menggambar di halaman ini.</span>
-        </p>
-        <p class="hero-hint hero-hint--touch" data-i18n-html="hero.hintTouch">Tekan ikon pensil di kanan atas, lalu seret di layar untuk menggambar.</p>
       </div>
+    </section>
 
-      <div class="hero-photo">
-        <span class="hero-star" aria-hidden="true">✦</span>
-        <figure class="polaroid polaroid--hero" data-parallax="6">
-          <span class="tape tape--tl" aria-hidden="true"></span>
-          <span class="tape tape--br" aria-hidden="true"></span>
-          <img src="assets/img/portrait-beach-600.webp"
-                     srcset="assets/img/portrait-beach-400.webp 400w, assets/img/portrait-beach-600.webp 600w, assets/img/portrait-beach.webp 800w"
-                     sizes="(max-width: 619px) 262px, (max-width: 979px) 300px, 340px" width="800" height="1000"
-               alt="Irkham berdiri di air laut jernih dengan topi biru" fetchpriority="high" decoding="async" />
-          <figcaption data-i18n="hero.photoCaption">Pantai — 2026</figcaption>
-        </figure>
-        <span class="hero-note" aria-hidden="true" data-i18n="hero.photoNote">itu saya, bukan sketsa</span>
-        <svg class="hero-arrow" viewBox="0 0 120 80" aria-hidden="true">
-          <path d="M8,10 C40,6 78,20 92,50" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
-          <path d="M80,44 L92,52 L86,64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-        </svg>
+    <!-- ABOUT -->
+    <section id="act-about" class="section-flat">
+      <div class="section-header">
+        <h2>// 01 Tentang Saya</h2>
+        <div class="header-line"></div>
       </div>
-    </div>
-
-    <a href="#about" class="scroll-cue" aria-label="Gulir ke tentang" data-i18n-aria="hero.scrollAria">
-      <span data-i18n="hero.scroll">gulir</span><span aria-hidden="true">↓</span>
-    </a>
-  </section>
-
-  <!-- ============ ABOUT ============ -->
-  <section class="page page-about" id="about">
-    <div class="section-head" data-reveal>
-      <h2 class="chapter-title"><span class="chapter-num">01</span><span data-i18n="about.title">Tentang</span></h2>
-      <p class="chapter-sub" data-i18n="about.sub">Bukan sekadar CV — ini halaman catatan saya.</p>
-    </div>
-
-    <div class="about-grid">
-      <div class="paper-sheet paper-sheet--tilt-left" data-tilt data-reveal>
-        <span class="paper-tape" aria-hidden="true"></span>
-        <p class="handwrite" data-i18n-html="about.p1">
-          Saya <strong>Irkham Daffa Fahrezi</strong>, siswa SMK yang percaya bahwa teknologi yang baik itu
-          <u>mudah dipakai</u>, <u>indah dilihat</u>, dan <u>memberi nilai nyata</u>. Halaman ini adalah
-          ruang kerja saya: ada sketsa, ada coretan, ada ide yang sedang saya ubah jadi kenyataan lewat kode.
-        </p>
-        <p class="handwrite" data-i18n="about.p2">
-          Dari HTML &amp; CSS sampai Canvas API, saya belajar dengan membuat hal-hal kecil yang
-          benar-benar dipakai — game, tool kelas, dan portofolio ini sendiri.
-        </p>
-
-        <div class="margin-note">
-          <span class="note-pin" aria-hidden="true">📌</span>
-          <em data-i18n="about.note">"Lebih baik selesai daripada sempurna — lalu perbaiki besok."</em>
+      
+      <div class="code-gutter-block">
+        <div class="code-gutter">
+          <span>01</span><span>02</span><span>03</span><span>04</span><span>05</span>
         </div>
-
-        <div class="about-stats">
-          <div class="stat">
-            <strong id="gh-repo-count">20</strong>
-            <span data-i18n="about.stats.repos">repo publik</span>
-          </div>
-          <div class="stat">
-            <strong>05</strong>
-            <span data-i18n="about.stats.projects">proyek live</span>
-          </div>
-          <div class="stat">
-            <strong>01</strong>
-            <span data-i18n="about.stats.sketchbook">buku sketsa</span>
-          </div>
-        </div>
-
-        <div class="about-actions">
-          <a class="stamp-btn" href="cv/Irkham-Daffa-Fahrezi-CV.pdf" download="Irkham-Daffa-Fahrezi-CV.pdf">
-            <span class="stamp-top">CV</span>
-            <span class="stamp-bottom" data-i18n="about.resume">Unduh CV</span>
-          </a>
-          <a class="btn-ink btn-ink--ghost btn-ink--small" href="#contact">
-            <span data-i18n="about.cta">Ajak saya kolaborasi</span> →
-          </a>
-        </div>
-        <p class="stamp-note" data-i18n="about.resumeNote">PDF · 1 halaman · dibuat dari HTML</p>
-      </div>
-
-      <div class="about-photos" data-reveal>
-        <figure class="polaroid polaroid--about" data-parallax="10">
-          <span class="tape tape--tl" aria-hidden="true"></span>
-          <img src="assets/img/portrait-about.webp" width="860" height="860" loading="lazy" decoding="async"
-               alt="Potret wajah Irkham di depan Katedral Jakarta" />
-          <figcaption data-i18n="about.photoCaption">Katedral — Jakarta, 2026</figcaption>
-        </figure>
-
-        <figure class="polaroid polaroid--team" data-parallax="14">
-          <span class="tape tape--tr" aria-hidden="true"></span>
-          <img src="assets/img/group-cafe-sm.webp" width="640" height="480" loading="lazy" decoding="async"
-               alt="Irkham bersama dua teman di depan kafe" />
-          <figcaption>
-            <span data-i18n="about.teamCaption">Tim &amp; kolaborasi</span>
-            <small data-i18n="about.teamNote">belajar bareng lebih seru</small>
-          </figcaption>
-        </figure>
-
-        <span class="about-scribble" aria-hidden="true">↝</span>
-        <p class="about-photo-note" data-i18n="about.photoNote">dua foto, dua sisi: sendiri &amp; bersama.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ SKILLS ============ -->
-  <section class="page page-skills" id="skills">
-    <div class="section-head" data-reveal>
-      <h2 class="chapter-title"><span class="chapter-num">02</span><span data-i18n="skills.title">Keahlian</span></h2>
-      <p class="chapter-sub" data-i18n="skills.sub">Klik atau arahkan kursor ke tag untuk melihat level jujur saya.</p>
-    </div>
-
-    <div class="skills-grid">
-      <div class="skill-group" data-reveal>
-        <h3 class="skill-group-title" data-i18n="skills.group.frontend">Frontend</h3>
-        <div class="skill-cloud">
-          <button type="button" class="skill-tag" data-skill="html" data-level="90" style="--r:-4deg">HTML5</button>
-          <button type="button" class="skill-tag" data-skill="css" data-level="88" style="--r:3deg">CSS3</button>
-          <button type="button" class="skill-tag" data-skill="js" data-level="82" style="--r:-2deg">JavaScript</button>
-          <button type="button" class="skill-tag" data-skill="responsive" data-level="86" style="--r:4deg">Responsive</button>
+        <div class="code-content">
+          <p>Siswa SMK yang belajar mandiri di bidang pengembangan web, pembuatan game ringan, dan desain antarmuka.</p>
+          <p>Fokus pada produk yang mudah dipakai dan memberi nilai nyata.</p>
+          <p>Alat kerja utama: VS Code, Chrome DevTools, Git, GitHub Pages, Canvas API.</p>
+          <p>Bahasa & Engine: JavaScript, Python, HTML, CSS, Ruby, PHP, Java, Godot, Lua.</p>
+          <p>Tidak suka library berat. Lebih suka paham cara kerjanya dari nol.</p>
         </div>
       </div>
 
-      <div class="skill-group" data-reveal>
-        <h3 class="skill-group-title" data-i18n="skills.group.tools">Alat &amp; Otomasi</h3>
-        <div class="skill-cloud">
-          <button type="button" class="skill-tag" data-skill="python" data-level="70" style="--r:3deg">Python</button>
-          <button type="button" class="skill-tag" data-skill="git" data-level="72" style="--r:-3deg">Git</button>
-          <button type="button" class="skill-tag" data-skill="canvas" data-level="80" style="--r:5deg">Canvas API</button>
+      <div class="widget-building">
+        <div class="widget-title">Currently Building</div>
+        <p>Menyempurnakan antarmuka Quotes Hari Ini dan sistem portofolio v3.1.</p>
+      </div>
+
+      <div class="principles-code">
+        <div class="code-header">principles.js</div>
+        <pre><code><span class="kw">const</span> principles = {
+  motto: <span class="str">"Lebih baik selesai daripada sempurna — lalu perbaiki besok."</span>,
+  approach: [<span class="str">"bongkar ide"</span>, <span class="str">"rakit prototipe"</span>, <span class="str">"uji langsung"</span>],
+  dependencies: <span class="num">0</span>
+};</code></pre>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="act-1" class="section-flat">
+      <div class="section-header">
+        <h2>// 02 Rak Prototipe</h2>
+        <p class="section-subtitle">Eksperimen yang pernah saya kerjakan.</p>
+        <div class="header-line"></div>
+      </div>
+      
+      <div class="filters" role="tablist">
+        <div class="filter-group" id="filter-category">
+          <button class="filter-btn active" data-filter="all">Semua</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="game">Game</button>
+          <button class="filter-btn" data-filter="uiux">UI/UX</button>
+        </div>
+        <div class="filter-group" id="filter-tech">
+          <!-- Diisi oleh JS -->
         </div>
       </div>
+      <div id="project-grid" class="project-grid"></div>
+    </section>
 
-      <div class="skill-group" data-reveal>
-        <h3 class="skill-group-title" data-i18n="skills.group.design">Desain &amp; Lainnya</h3>
-        <div class="skill-cloud">
-          <button type="button" class="skill-tag" data-skill="uiux" data-level="78" style="--r:-5deg">UI/UX</button>
-          <button type="button" class="skill-tag" data-skill="a11y" data-level="75" style="--r:2deg">Accessibility</button>
+    <!-- SKILLS -->
+    <section id="act-2" class="section-flat">
+      <div class="section-header">
+        <h2>// 03 Meja Alat</h2>
+        <p class="section-subtitle">Penilaian jujur, bukan klaim kosong.</p>
+        <div class="header-line"></div>
+      </div>
+      <h3 class="subsection-title">Core Stack</h3>
+      <div id="core-stack" class="tools-grid"></div>
+      
+      <h3 class="subsection-title" style="margin-top: 3rem;">Sandbox / Eksplorasi</h3>
+      <div id="sandbox" class="sandbox-grid">
+        <!-- Diisi oleh JS -->
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="act-3" class="section-flat">
+      <div class="section-header">
+        <h2>// 04 Papan Catatan</h2>
+        <p class="section-subtitle">Catatan lapangan dari hidup di luar layar.</p>
+        <div class="header-line"></div>
+      </div>
+      <div class="filters" id="gallery-filters" role="tablist">
+        <button class="filter-btn active" data-filter="all">Semua</button>
+        <button class="filter-btn" data-filter="fieldNote">Catatan Lapangan</button>
+        <button class="filter-btn" data-filter="prototype">Prototipe</button>
+      </div>
+      <div id="gallery-grid" class="gallery-grid"></div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section id="act-4" class="section-flat">
+      <div class="section-header">
+        <h2>// 05 Perjalanan Belajar</h2>
+        <p class="section-subtitle">Riwayat commit hidup saya.</p>
+        <div class="header-line"></div>
+      </div>
+      <div id="git-log" class="git-log">
+        <!-- Diisi oleh JS -->
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="act-5" class="section-flat">
+      <div class="section-header">
+        <h2>// 06 Kontak</h2>
+        <p class="section-subtitle">Kirim pesan seperti di zaman mesin tik.</p>
+        <div class="header-line"></div>
+      </div>
+      
+      <div id="msg-chips" class="msg-chips">
+        <button class="chip-btn" data-template="web">Tawaran Proyek Web/Game</button>
+        <button class="chip-btn" data-template="kolab">Ajakan Kolaborasi</button>
+        <button class="chip-btn" data-template="sapa">Sekadar Menyapa</button>
+      </div>
+
+      <form id="contact-form" class="contact-form" action="https://formspree.io/f/xpwdqayr" method="POST">
+        <div class="form-group">
+          <label for="name">Nama</label>
+          <input type="text" id="name" name="name" required placeholder="Siapa Anda?">
+          <span class="form-error" id="name-error"></span>
         </div>
-      </div>
-    </div>
-
-    <p class="skills-hint" data-reveal data-i18n="skills.hint">psst — semua angka ini penilaian jujur, bukan klaim.</p>
-    <div class="skill-tip" id="skill-tip" role="tooltip" aria-hidden="true">
-      <span class="skill-tip-pin" aria-hidden="true">📌</span>
-      <span class="skill-tip-name" id="skill-tip-name"></span>
-      <span class="skill-tip-bar"><i id="skill-tip-fill"></i></span>
-      <span class="skill-tip-level" id="skill-tip-level"></span>
-      <span class="skill-tip-note" id="skill-tip-note"></span>
-    </div>
-  </section>
-
-  <!-- ============ PROJECTS ============ -->
-  <section class="page page-projects" id="projects">
-    <div class="section-head" data-reveal>
-      <h2 class="chapter-title"><span class="chapter-num">03</span><span data-i18n="projects.title">Proyek Pilihan</span></h2>
-      <p class="chapter-sub" data-i18n="projects.sub">Balik halamannya, atau klik kartu untuk membaca studi kasus.</p>
-    </div>
-
-    <div class="filter-bar" role="group" aria-label="Filter kategori proyek" data-i18n-aria="projects.filter.aria" data-reveal>
-      <button type="button" class="filter-chip is-active" data-filter="all" aria-pressed="true">
-        <span data-i18n="projects.filter.all">Semua</span><span class="chip-count">6</span>
-      </button>
-      <button type="button" class="filter-chip" data-filter="web" aria-pressed="false">
-        <span data-i18n="projects.filter.web">Web</span><span class="chip-count">2</span>
-      </button>
-      <button type="button" class="filter-chip" data-filter="game" aria-pressed="false">
-        <span data-i18n="projects.filter.game">Game</span><span class="chip-count">3</span>
-      </button>
-      <button type="button" class="filter-chip" data-filter="uiux" aria-pressed="false">
-        <span data-i18n="projects.filter.uiux">UI/UX</span><span class="chip-count">1</span>
-      </button>
-    </div>
-
-    <div class="book" id="book" tabindex="0" role="group" aria-label="Buku proyek 3D" data-i18n-aria="projects.bookAria" data-reveal>
-      <div class="book-inner" id="book-inner">
-        <span class="book-ribbon" aria-hidden="true"></span>
-
-        <article class="book-page" data-index="0" data-cat="game" data-project="mafia">
-          <div class="page-face page-front">
-            <span class="page-corner">01</span>
-            <button type="button" class="project-cover" data-open-project="mafia" aria-label="Buka studi kasus Mafia Game">
-              <img src="assets/img/mafia-800.webp" width="800" height="386" loading="lazy" decoding="async"
-                   alt="Tangkapan layar game Mafia: City of Shadows" />
-              <span class="cover-cta" data-i18n="projects.detail">Studi kasus</span>
-            </button>
-            <div class="project-head">
-              <h3 class="project-title">Mafia Game</h3>
-              <span class="project-cat">Game</span>
-            </div>
-            <p class="project-desc" data-i18n="project.mafia.desc">Game deduksi sosial: siapa bohong, siapa jujur? Semua peran, giliran, dan voting jalan di satu browser.</p>
-            <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
-            <div class="project-meta">
-              <span class="gh-stat" data-repo="Mafia_game-"><span class="gh-dot" aria-hidden="true"></span><span class="gh-text"></span></span>
-            </div>
-            <div class="project-actions">
-              <button type="button" class="btn-ink btn-ink--small" data-open-project="mafia">📖 <span data-i18n="projects.detail">Studi kasus</span></button>
-              <a class="btn-ink btn-ink--small btn-ink--primary" href="https://ikanbunterl.github.io/Mafia_game-/" target="_blank" rel="noopener">
-                🎮 <span data-i18n="projects.live">Live</span>
-              </a>
-            </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required placeholder="email@contoh.com">
+          <span class="form-error" id="email-error"></span>
+        </div>
+        <div class="form-group">
+          <label for="message">Pesan</label>
+          <textarea id="message" name="message" rows="5" required placeholder="Minimal 10 karakter. Ceritakan apa yang membuat Anda tertarik."></textarea>
+          <div class="form-footer">
+            <span class="form-error" id="message-error"></span>
+            <span id="char-counter" class="char-counter">0 / min 10 karakter</span>
           </div>
-          <div class="page-face page-back" aria-hidden="true"><span class="back-note">— catatan —</span></div>
-        </article>
-
-        <article class="book-page" data-index="1" data-cat="game" data-project="doodle">
-          <div class="page-face page-front">
-            <span class="page-corner">02</span>
-            <button type="button" class="project-cover" data-open-project="doodle" aria-label="Buka studi kasus DoodleLeap">
-              <img src="assets/img/doodle-800.webp" width="800" height="418" loading="lazy" decoding="async"
-                   alt="Tangkapan layar DoodleLeap dengan kartu petunjuk" />
-              <span class="cover-cta" data-i18n="projects.detail">Studi kasus</span>
-            </button>
-            <div class="project-head">
-              <h3 class="project-title">DoodleLeap</h3>
-              <span class="project-cat">Game</span>
-            </div>
-            <p class="project-desc" data-i18n="project.doodle.desc">Endless jumper: gambar sendiri pijakan tintamu, lalu melompat setinggi mungkin.</p>
-            <div class="project-tags"><span>Canvas API</span><span>JavaScript</span></div>
-            <div class="project-meta">
-              <span class="gh-stat" data-repo="doodle"><span class="gh-dot" aria-hidden="true"></span><span class="gh-text"></span></span>
-            </div>
-            <div class="project-actions">
-              <button type="button" class="btn-ink btn-ink--small" data-open-project="doodle">📖 <span data-i18n="projects.detail">Studi kasus</span></button>
-              <a class="btn-ink btn-ink--small btn-ink--primary" href="https://ikanbunterl.github.io/doodle/" target="_blank" rel="noopener">
-                🎮 <span data-i18n="projects.live">Live</span>
-              </a>
-            </div>
-          </div>
-          <div class="page-face page-back" aria-hidden="true"><span class="back-note">— catatan —</span></div>
-        </article>
-
-        <article class="book-page" data-index="2" data-cat="game" data-project="food">
-          <div class="page-face page-front">
-            <span class="page-corner">03</span>
-            <button type="button" class="project-cover" data-open-project="food" aria-label="Buka studi kasus Food Gacha">
-              <img src="assets/img/food-gacha-800.webp" width="800" height="418" loading="lazy" decoding="async"
-                   alt="Tangkapan layar Food Gacha 8-Bit Food RNG" />
-              <span class="cover-cta" data-i18n="projects.detail">Studi kasus</span>
-            </button>
-            <div class="project-head">
-              <h3 class="project-title">Food Gacha</h3>
-              <span class="project-cat">Game</span>
-            </div>
-            <p class="project-desc" data-i18n="project.food.desc">Gacha kuliner 8-bit dengan rarity, pity counter, dan koleksi makanan yang tersimpan.</p>
-            <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
-            <div class="project-meta">
-              <span class="gh-stat" data-repo="Foodgacha"><span class="gh-dot" aria-hidden="true"></span><span class="gh-text"></span></span>
-            </div>
-            <div class="project-actions">
-              <button type="button" class="btn-ink btn-ink--small" data-open-project="food">📖 <span data-i18n="projects.detail">Studi kasus</span></button>
-              <a class="btn-ink btn-ink--small btn-ink--primary" href="https://ikanbunterl.github.io/Foodgacha/" target="_blank" rel="noopener">
-                🎮 <span data-i18n="projects.live">Live</span>
-              </a>
-            </div>
-          </div>
-          <div class="page-face page-back" aria-hidden="true"><span class="back-note">— catatan —</span></div>
-        </article>
-
-        <article class="book-page" data-index="3" data-cat="web" data-project="rng">
-          <div class="page-face page-front">
-            <span class="page-corner">04</span>
-            <button type="button" class="project-cover" data-open-project="rng" aria-label="Buka studi kasus RNG Simulator">
-              <img src="assets/img/rng-800.webp" width="800" height="388" loading="lazy" decoding="async"
-                   alt="Tangkapan layar RNG Game dengan tombol spin" />
-              <span class="cover-cta" data-i18n="projects.detail">Studi kasus</span>
-            </button>
-            <div class="project-head">
-              <h3 class="project-title">RNG Simulator</h3>
-              <span class="project-cat">Web</span>
-            </div>
-            <p class="project-desc" data-i18n="project.rng.desc">Simulator probabilitas dengan animasi roll, riwayat, dan visual rarity.</p>
-            <div class="project-tags"><span>HTML</span><span>JavaScript</span><span>CSS</span></div>
-            <div class="project-meta">
-              <span class="gh-stat" data-repo="RNG_SIMULATOR"><span class="gh-dot" aria-hidden="true"></span><span class="gh-text"></span></span>
-            </div>
-            <div class="project-actions">
-              <button type="button" class="btn-ink btn-ink--small" data-open-project="rng">📖 <span data-i18n="projects.detail">Studi kasus</span></button>
-              <a class="btn-ink btn-ink--small btn-ink--primary" href="https://ikanbunterl.github.io/RNG_SIMULATOR/" target="_blank" rel="noopener">
-                🎲 <span data-i18n="projects.live">Live</span>
-              </a>
-            </div>
-          </div>
-          <div class="page-face page-back" aria-hidden="true"><span class="back-note">— catatan —</span></div>
-        </article>
-
-        <article class="book-page" data-index="4" data-cat="web" data-project="jadwal">
-          <div class="page-face page-front">
-            <span class="page-corner">05</span>
-            <button type="button" class="project-cover" data-open-project="jadwal" aria-label="Buka studi kasus Bot Kelas">
-              <img src="assets/img/jadwal-800.webp" width="800" height="667" loading="lazy" decoding="async"
-                   alt="Tangkapan layar kartu info kelas dari Bot Kelas Automation" />
-              <span class="cover-cta" data-i18n="projects.detail">Studi kasus</span>
-            </button>
-            <div class="project-head">
-              <h3 class="project-title">Bot Kelas</h3>
-              <span class="project-cat">Web</span>
-            </div>
-            <p class="project-desc" data-i18n="project.jadwal.desc">Bot kelas: ubah data JSON jadi kartu info kelas yang rapi setiap pagi.</p>
-            <div class="project-tags"><span>Python</span><span>JSON</span><span>pygetwindow</span></div>
-            <div class="project-meta">
-              <span class="gh-stat" data-repo="jadwal-pelajaran"><span class="gh-dot" aria-hidden="true"></span><span class="gh-text"></span></span>
-            </div>
-            <div class="project-actions">
-              <button type="button" class="btn-ink btn-ink--small" data-open-project="jadwal">📖 <span data-i18n="projects.detail">Studi kasus</span></button>
-              <a class="btn-ink btn-ink--small btn-ink--primary" href="https://github.com/ikanbunterl/jadwal-pelajaran" target="_blank" rel="noopener">
-                💻 <span data-i18n="projects.code">Kode</span>
-              </a>
-            </div>
-          </div>
-          <div class="page-face page-back" aria-hidden="true"><span class="back-note">— catatan —</span></div>
-        </article>
-
-        <article class="book-page" data-index="5" data-cat="uiux" data-project="sketchbook">
-          <div class="page-face page-front">
-            <span class="page-corner">06</span>
-            <button type="button" class="project-cover" data-open-project="sketchbook" aria-label="Buka studi kasus Buku Sketsa">
-              <img src="assets/img/portfolio-cover.webp" width="800" height="420" loading="lazy" decoding="async"
-                   alt="Kartu portofolio Buku Sketsa" />
-              <span class="cover-cta" data-i18n="projects.detail">Studi kasus</span>
-            </button>
-            <div class="project-head">
-              <h3 class="project-title">Buku Sketsa</h3>
-              <span class="project-cat">UI/UX</span>
-            </div>
-            <p class="project-desc" data-i18n="project.sketchbook.desc">Situs yang sedang kamu baca: buku sketsa interaktif, bilingual, PWA, tanpa framework.</p>
-            <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>PWA</span></div>
-            <div class="project-meta">
-              <span class="gh-stat" data-repo="portofolioo"><span class="gh-dot" aria-hidden="true"></span><span class="gh-text"></span></span>
-            </div>
-            <div class="project-actions">
-              <button type="button" class="btn-ink btn-ink--small" data-open-project="sketchbook">📖 <span data-i18n="projects.detail">Studi kasus</span></button>
-              <a class="btn-ink btn-ink--small btn-ink--primary" href="#hero">
-                ✨ <span data-i18n="projects.viewSite">Situs ini</span>
-              </a>
-            </div>
-          </div>
-          <div class="page-face page-back" aria-hidden="true"><span class="back-note">— catatan —</span></div>
-        </article>
-
-      </div>
-
-      <div class="book-controls">
-        <button class="btn-ink btn-ink--ghost btn-ink--small" id="page-prev" type="button" aria-label="Halaman sebelumnya" data-i18n-aria="projects.prevAria">← <span data-i18n="projects.prev">Sebelumnya</span></button>
-        <span class="page-indicator" id="page-indicator">1 / 6</span>
-        <button class="btn-ink btn-ink--ghost btn-ink--small" id="page-next" type="button" aria-label="Halaman berikutnya" data-i18n-aria="projects.nextAria"><span data-i18n="projects.next">Selanjutnya</span> →</button>
-      </div>
-    </div>
-
-    <p class="projects-note" data-reveal data-i18n="projects.note">6 proyek · semuanya jalan di browser · tanpa framework</p>
-  </section>
-
-  <!-- ============ GALLERY ============ -->
-  <section class="page page-gallery" id="gallery">
-    <div class="section-head" data-reveal>
-      <h2 class="chapter-title"><span class="chapter-num">04</span><span data-i18n="gallery.title">Meja Karya</span></h2>
-      <p class="chapter-sub" data-i18n="gallery.sub">Seret, putar, tumpuk — seperti foto yang berserakan di meja.</p>
-    </div>
-
-    <div class="gallery-tools" data-reveal>
-      <p class="gallery-hint"><span aria-hidden="true">🖐</span> <span data-i18n="gallery.hint">Seret untuk memindahkan · klik foto untuk memperbesar</span></p>
-      <button class="text-btn" id="desk-reset" type="button">↺ <span data-i18n="gallery.reset">Rapikan meja</span></button>
-    </div>
-
-    <div class="desk" id="desk" data-reveal>
-      <figure class="polaroid draggable" style="--x:2%;--y:4%;--r:-7deg;--z:3">
-        <button class="polaroid-media" type="button" data-lightbox="assets/img/mafia.webp" data-caption-key="gallery.mafia" data-alt="Mafia Game">
-          <img src="assets/img/mafia-sm.webp" width="640" height="480" loading="lazy" decoding="async" alt="Tangkapan layar Mafia Game" />
-          <span class="zoom-badge" aria-hidden="true">🔍</span>
+        </div>
+        <button type="submit" class="btn-primary btn-submit">
+          <span>Kirim pesawat kertas</span>
+          <span class="paper-plane" aria-hidden="true">✈</span>
         </button>
-        <figcaption class="polaroid-cap">
-          <strong data-i18n="gallery.mafia.title">Mafia Game</strong>
-          <small data-i18n="gallery.mafia.sub">Deduksi &amp; logika peran</small>
-          <a href="https://ikanbunterl.github.io/Mafia_game-/" target="_blank" rel="noopener" data-i18n="gallery.open">Buka →</a>
-        </figcaption>
-      </figure>
-
-      <figure class="polaroid draggable" style="--x:21%;--y:2%;--r:5deg;--z:4">
-        <button class="polaroid-media" type="button" data-lightbox="assets/img/food-gacha.webp" data-caption-key="gallery.food" data-alt="Food Gacha">
-          <img src="assets/img/food-gacha-sm.webp" width="640" height="480" loading="lazy" decoding="async" alt="Tangkapan layar Food Gacha" />
-          <span class="zoom-badge" aria-hidden="true">🔍</span>
-        </button>
-        <figcaption class="polaroid-cap">
-          <strong data-i18n="gallery.food.title">Food Gacha</strong>
-          <small data-i18n="gallery.food.sub">RNG, rarity, koleksi</small>
-          <a href="https://ikanbunterl.github.io/Foodgacha/" target="_blank" rel="noopener" data-i18n="gallery.open">Buka →</a>
-        </figcaption>
-      </figure>
-
-      <figure class="polaroid draggable" style="--x:41%;--y:7%;--r:-4deg;--z:5">
-        <button class="polaroid-media" type="button" data-lightbox="assets/img/doodle.webp" data-caption-key="gallery.doodle" data-alt="DoodleLeap">
-          <img src="assets/img/doodle-sm.webp" width="640" height="480" loading="lazy" decoding="async" alt="Tangkapan layar DoodleLeap" />
-          <span class="zoom-badge" aria-hidden="true">🔍</span>
-        </button>
-        <figcaption class="polaroid-cap">
-          <strong data-i18n="gallery.doodle.title">DoodleLeap</strong>
-          <small data-i18n="gallery.doodle.sub">Canvas &amp; fisika</small>
-          <a href="https://ikanbunterl.github.io/doodle/" target="_blank" rel="noopener" data-i18n="gallery.open">Buka →</a>
-        </figcaption>
-      </figure>
-
-      <figure class="polaroid draggable" style="--x:61%;--y:3%;--r:6deg;--z:3">
-        <button class="polaroid-media" type="button" data-lightbox="assets/img/rng.webp" data-caption-key="gallery.rng" data-alt="RNG Simulator">
-          <img src="assets/img/rng-sm.webp" width="640" height="480" loading="lazy" decoding="async" alt="Tangkapan layar RNG Simulator" />
-          <span class="zoom-badge" aria-hidden="true">🔍</span>
-        </button>
-        <figcaption class="polaroid-cap">
-          <strong data-i18n="gallery.rng.title">RNG Simulator</strong>
-          <small data-i18n="gallery.rng.sub">Probabilitas yang seru</small>
-          <a href="https://ikanbunterl.github.io/RNG_SIMULATOR/" target="_blank" rel="noopener" data-i18n="gallery.open">Buka →</a>
-        </figcaption>
-      </figure>
-
-      <figure class="polaroid draggable" style="--x:79%;--y:10%;--r:-8deg;--z:6">
-        <button class="polaroid-media" type="button" data-lightbox="assets/img/jadwal.webp" data-caption-key="gallery.jadwal" data-alt="Bot Kelas">
-          <img src="assets/img/jadwal-sm.webp" width="640" height="480" loading="lazy" decoding="async" alt="Tangkapan layar kartu info kelas" />
-          <span class="zoom-badge" aria-hidden="true">🔍</span>
-        </button>
-        <figcaption class="polaroid-cap">
-          <strong data-i18n="gallery.jadwal.title">Bot Kelas</strong>
-          <small data-i18n="gallery.jadwal.sub">Otomasi &amp; template pesan</small>
-          <a href="https://github.com/ikanbunterl/jadwal-pelajaran" target="_blank" rel="noopener" data-i18n="gallery.open">Buka →</a>
-        </figcaption>
-      </figure>
-
-      <figure class="polaroid draggable" style="--x:4%;--y:52%;--r:6deg;--z:4">
-        <button class="polaroid-media" type="button" data-lightbox="assets/img/beach.webp" data-caption-key="gallery.beach" data-alt="Pantai">
-          <img src="assets/img/beach-sm.webp" width="640" height="480" loading="lazy" decoding="async" alt="Irkham di pantai" />
-          <span class="zoom-badge" aria-hidden="true">🔍</span>
-        </button>
-        <figcaption class="polaroid-cap">
-          <strong data-i18n="gallery.beach.title">Pantai</strong>
-          <small data-i18n="gallery.beach.sub">Ruang untuk berpikir</small>
-        </figcaption>
-      </figure>
-
-      <figure class="polaroid draggable" style="--x:24%;--y:56%;--r:-5deg;--z:5">
-        <button class="polaroid-media" type="button" data-lightbox="assets/img/cathedral.webp" data-caption-key="gallery.cathedral" data-alt="Katedral">
-          <img src="assets/img/cathedral-sm.webp" width="640" height="480" loading="lazy" decoding="async" alt="Irkham di depan Katedral Jakarta" />
-          <span class="zoom-badge" aria-hidden="true">🔍</span>
-        </button>
-        <figcaption class="polaroid-cap">
-          <strong data-i18n="gallery.cathedral.title">Katedral</strong>
-          <small data-i18n="gallery.cathedral.sub">Eksplorasi &amp; rasa ingin tahu</small>
-        </figcaption>
-      </figure>
-
-      <figure class="polaroid draggable" style="--x:44%;--y:51%;--r:4deg;--z:6">
-        <button class="polaroid-media" type="button" data-lightbox="assets/img/group-cafe.webp" data-caption-key="gallery.cafe" data-alt="Kolaborasi">
-          <img src="assets/img/group-cafe-sm.webp" width="640" height="480" loading="lazy" decoding="async" alt="Irkham bersama teman-teman di kafe" />
-          <span class="zoom-badge" aria-hidden="true">🔍</span>
-        </button>
-        <figcaption class="polaroid-cap">
-          <strong data-i18n="gallery.cafe.title">Kolaborasi</strong>
-          <small data-i18n="gallery.cafe.sub">Komunikasi &amp; teamwork</small>
-        </figcaption>
-      </figure>
-
-      <figure class="polaroid draggable" style="--x:65%;--y:57%;--r:-6deg;--z:3">
-        <button class="polaroid-media" type="button" data-lightbox="assets/img/icecream.webp" data-caption-key="gallery.ice" data-alt="Es krim">
-          <img src="assets/img/icecream-sm.webp" width="640" height="480" loading="lazy" decoding="async" alt="Irkham dan anak kecil makan es krim" />
-          <span class="zoom-badge" aria-hidden="true">🔍</span>
-        </button>
-        <figcaption class="polaroid-cap">
-          <strong data-i18n="gallery.ice.title">Es Krim</strong>
-          <small data-i18n="gallery.ice.sub">Rayakan hal kecil</small>
-        </figcaption>
-      </figure>
-
-      <span class="desk-label" aria-hidden="true">meja karya · 2026</span>
-    </div>
-  </section>
-
-  <!-- ============ JOURNEY ============ -->
-  <section class="page page-journey" id="journey">
-    <div class="section-head" data-reveal>
-      <h2 class="chapter-title"><span class="chapter-num">05</span><span data-i18n="journey.title">Perjalanan</span></h2>
-      <p class="chapter-sub" data-i18n="journey.sub">Bukan garis lurus — lebih seperti coretan yang akhirnya membentuk sesuatu.</p>
-    </div>
-
-    <div class="timeline" data-reveal>
-      <svg class="timeline-line" viewBox="0 0 80 1000" preserveAspectRatio="none" aria-hidden="true">
-        <path d="M40,10 C10,120 70,200 40,300 C12,400 68,480 38,580 C10,680 72,760 40,860 C22,920 50,960 40,990"
-              fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 7" />
-      </svg>
-
-      <ol class="milestones">
-        <li class="milestone" style="--tilt:-.7deg">
-          <span class="milestone-num">01</span>
-          <div class="milestone-card">
-            <span class="milestone-tag" data-i18n="journey.phase1.tag">awal</span>
-            <h3 data-i18n="journey.phase1.title">Rasa ingin tahu</h3>
-            <p data-i18n="journey.phase1.desc">Mulai dari HTML &amp; CSS. Bikin halaman statis pertama, lalu jatuh cinta pada detail kecil: hover, bayangan, sudut membulat.</p>
-          </div>
-        </li>
-        <li class="milestone" style="--tilt:.6deg">
-          <span class="milestone-num">02</span>
-          <div class="milestone-card">
-            <span class="milestone-tag" data-i18n="journey.phase2.tag">naik level</span>
-            <h3 data-i18n="journey.phase2.title">Masuk ke JavaScript</h3>
-            <p data-i18n="journey.phase2.desc">DOM, event, dan localStorage. Mulai bikin tool kecil yang benar-benar dipakai — termasuk bot kelas untuk teman sekelas.</p>
-          </div>
-        </li>
-        <li class="milestone" style="--tilt:-.5deg">
-          <span class="milestone-num">03</span>
-          <div class="milestone-card">
-            <span class="milestone-tag" data-i18n="journey.phase3.tag">membuat dunia</span>
-            <h3 data-i18n="journey.phase3.title">Game pertama: Mafia</h3>
-            <p data-i18n="journey.phase3.desc">Belajar state machine, peran rahasia, giliran, dan cara menjaga UI tetap jujur pada pemain. Satu layar, banyak cerita.</p>
-          </div>
-        </li>
-        <li class="milestone" style="--tilt:.7deg">
-          <span class="milestone-num">04</span>
-          <div class="milestone-card">
-            <span class="milestone-tag" data-i18n="journey.phase4.tag">bermain tinta</span>
-            <h3 data-i18n="journey.phase4.title">Canvas &amp; DoodleLeap</h3>
-            <p data-i18n="journey.phase4.desc">Fisika platform, partikel, input sentuh, dan lima mekanik baru. Di sinilah saya paling banyak belajar soal game loop dan toleransi.</p>
-          </div>
-        </li>
-        <li class="milestone milestone--now" style="--tilt:-.6deg">
-          <span class="milestone-num">05</span>
-          <div class="milestone-card">
-            <span class="milestone-tag" data-i18n="journey.phase5.tag">sekarang</span>
-            <h3 data-i18n="journey.phase5.title">UI/UX, aksesibilitas, performa</h3>
-            <p data-i18n="journey.phase5.desc">Portofolio ini adalah ringkasan cara saya berpikir: cepat, aksesibel, dan tetap punya kepribadian. Saya terbuka untuk proyek berikutnya.</p>
-          </div>
-        </li>
-      </ol>
-    </div>
-  </section>
-
-  <!-- ============ CONTACT ============ -->
-  <section class="page page-contact" id="contact">
-    <div class="section-head" data-reveal>
-      <h2 class="chapter-title"><span class="chapter-num">06</span><span data-i18n="contact.title">Kirim Surat</span></h2>
-      <p class="chapter-sub" data-i18n="contact.sub">Formulir ini benar-benar mengirim pesan — bukan sekadar tautan mailto.</p>
-    </div>
-
-    <div class="contact-grid">
-      <div class="envelope-wrap" data-reveal>
-        <div class="envelope" id="envelope">
-          <button class="envelope-flap" id="envelope-flap" type="button" aria-expanded="true" aria-controls="envelope-body" aria-label="Buka atau tutup amplop" data-i18n-aria="contact.envelope">
-            <span class="flap-seal" aria-hidden="true">✉</span>
-          </button>
-          <div class="envelope-body" id="envelope-body">
-            <form class="contact-form" id="contact-form" novalidate>
-              <p class="letter-intro" data-i18n="contact.form.intro">Tertarik berkolaborasi, punya pertanyaan, atau sekadar ingin menyapa? Tulis pesanmu di bawah.</p>
-
-              <div class="form-row">
-                <div class="field">
-                  <label for="cf-name" data-i18n="contact.name">Nama</label>
-                  <input id="cf-name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="60"
-                         placeholder="Nama kamu" data-i18n-placeholder="contact.namePlaceholder" aria-describedby="cf-name-error" />
-                  <span class="field-error" id="cf-name-error" data-i18n="contact.errName">Tulis nama minimal 2 huruf.</span>
-                </div>
-                <div class="field">
-                  <label for="cf-email" data-i18n="contact.email">Email</label>
-                  <input id="cf-email" name="email" type="email" autocomplete="email" required
-                         placeholder="kamu@email.com" data-i18n-placeholder="contact.emailPlaceholder" aria-describedby="cf-email-error" />
-                  <span class="field-error" id="cf-email-error" data-i18n="contact.errEmail">Email-nya belum valid.</span>
-                </div>
-              </div>
-
-              <div class="field">
-                <label for="cf-topic" data-i18n="contact.topic">Topik</label>
-                <select id="cf-topic" name="topic">
-                  <option value="freelance" data-i18n="contact.topic.freelance">Freelance</option>
-                  <option value="magang" data-i18n="contact.topic.magang">Magang</option>
-                  <option value="kolaborasi" data-i18n="contact.topic.other">Kolaborasi</option>
-                  <option value="lain" data-i18n="contact.topic.lain">Lainnya</option>
-                </select>
-              </div>
-
-              <div class="field">
-                <label for="cf-message" data-i18n="contact.message">Pesan</label>
-                <textarea id="cf-message" name="message" rows="4" required minlength="10" maxlength="1200"
-                          placeholder="Ceritakan ide, kebutuhan, atau pertanyaanmu…" data-i18n-placeholder="contact.messagePlaceholder"
-                          aria-describedby="cf-message-error cf-message-count"></textarea>
-                <span class="field-meta"><span id="cf-message-count">0</span>/1200</span>
-                <span class="field-error" id="cf-message-error" data-i18n="contact.errMessage">Tulis pesan minimal 10 karakter.</span>
-              </div>
-
-              <input type="text" name="_gotcha" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true" />
-              <input type="hidden" name="_subject" value="Pesan baru dari portofolio Irkham.dev" />
-
-              <div class="form-actions">
-                <button class="btn-ink btn-ink--primary" id="cf-submit" type="submit">✉️ <span data-i18n="contact.submit">Kirim surat</span></button>
-                <span class="form-note" data-i18n="contact.privacy">Saya hanya memakai datamu untuk membalas pesan ini.</span>
-              </div>
-              <p class="form-status" id="cf-status" role="status" aria-live="polite"></p>
-            </form>
-          </div>
-        </div>
-      </div>
-
-      <aside class="contact-side" data-reveal>
-        <div class="availability">
-          <span class="availability-label" data-i18n="contact.statusTitle">Status saat ini</span>
-          <h3 data-i18n="contact.statusHeadline">Terbuka untuk proyek freelance, magang, dan kolaborasi.</h3>
-          <p data-i18n="contact.statusText">Biasanya membalas dalam 1×24 jam. Kalau urgent, sapa lewat Instagram.</p>
-          <span class="availability-dot" aria-hidden="true"></span>
-        </div>
-
-        <h3 class="contact-label" data-i18n="contact.direct">Atau sapa langsung:</h3>
-        <ul class="contact-list">
-          <li>
-            <a href="mailto:email@irkhamdaffa74.com">
-              <span class="contact-icon" aria-hidden="true">✉</span>
-              <span><strong>Email</strong><small>email@irkhamdaffa74.com</small></span>
-            </a>
-          </li>
-          <li>
-            <a href="https://github.com/ikanbunterl" target="_blank" rel="noopener">
-              <span class="contact-icon" aria-hidden="true">GH</span>
-              <span><strong>GitHub</strong><small>@ikanbunterl</small></span>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.instagram.com/someoneajahhh/" target="_blank" rel="noopener">
-              <span class="contact-icon" aria-hidden="true">IG</span>
-              <span><strong>Instagram</strong><small>@someoneajahhh</small></span>
-            </a>
-          </li>
-        </ul>
-
-        <a class="stamp-btn stamp-btn--small" href="cv/Irkham-Daffa-Fahrezi-CV.pdf" download="Irkham-Daffa-Fahrezi-CV.pdf">
-          <span class="stamp-top">CV</span>
-          <span class="stamp-bottom" data-i18n="about.resume">Unduh CV</span>
-        </a>
-        <p class="contact-note" data-i18n="contact.guestbookNote">Mau meninggalkan jejak tanpa mengirim email? Coba buku tamu di bawah.</p>
-      </aside>
-    </div>
-  </section>
-
-  <!-- ============ GUESTBOOK ============ -->
-  <section class="page page-guestbook" id="guestbook">
-    <div class="section-head" data-reveal>
-      <h2 class="chapter-title"><span class="chapter-num">07</span><span data-i18n="guestbook.title">Buku Tamu</span></h2>
-      <p class="chapter-sub" data-i18n="guestbook.sub">Tinggalkan satu baris — siapa tahu jadi awal kolaborasi.</p>
-    </div>
-
-    <div class="guestbook-grid">
-      <form class="guestbook-form paper-sheet paper-sheet--tilt-right" id="guestbook-form" data-reveal novalidate>
-        <span class="paper-tape paper-tape--right" aria-hidden="true"></span>
-        <div class="field">
-          <label for="gb-name" data-i18n="guestbook.name">Nama</label>
-          <input id="gb-name" name="name" type="text" maxlength="40" required placeholder="Nama kamu" data-i18n-placeholder="contact.namePlaceholder" />
-        </div>
-        <div class="field">
-          <label for="gb-message" data-i18n="guestbook.message">Pesan</label>
-          <textarea id="gb-message" name="message" rows="4" maxlength="280" required
-                    placeholder="Halo Irkham! …" data-i18n-placeholder="guestbook.placeholder"></textarea>
-          <span class="field-meta"><span id="gb-count">0</span>/280</span>
-        </div>
-        <input type="text" name="_gotcha" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true" />
-        <div class="form-actions">
-          <button class="btn-ink btn-ink--primary btn-ink--small" type="submit" id="gb-submit">📌 <span data-i18n="guestbook.submit">Tempel pesan</span></button>
-          <span class="storage-badge" id="gb-storage" data-i18n="guestbook.local">Mode lokal — pesan disimpan di browser ini.</span>
-        </div>
-        <p class="form-status" id="gb-status" role="status" aria-live="polite"></p>
+        <div id="form-status" class="form-status" aria-live="polite"></div>
       </form>
 
-      <div class="guestbook-list-wrap" data-reveal>
-        <div class="guestbook-list" id="guestbook-list"></div>
-        <p class="guestbook-empty" id="guestbook-empty" data-i18n="guestbook.empty">Belum ada pesan. Jadilah yang pertama menulis.</p>
+      <div class="contact-links">
+        <div class="contact-card">
+          <span>email@irkhamdaffa74.com</span>
+          <button id="copy-email-btn" class="btn-ghost" data-copy="email@irkhamdaffa74.com">Salin</button>
+        </div>
+        <a href="https://github.com/ikanbunterl" target="_blank" rel="noopener" class="contact-link">GitHub</a>
+        <a href="https://instagram.com/someoneajahhh" target="_blank" rel="noopener" class="contact-link">Instagram</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-philosophy">Lebih baik selesai daripada sempurna — lalu perbaiki besok.</p>
+    <p class="footer-rights">Dibangun dengan tangan, tanpa library eksternal.</p>
+    <p class="footer-credit">© 2026 Irkham Daffa Fahrezi</p>
+  </footer>
+
+  <!-- MOBILE BOTTOM DOCK -->
+  <nav class="bottom-dock" aria-label="Navigasi mobile">
+    <a href="#act-about" class="dock-item"><span class="dock-icon">📄</span><span>Tentang</span></a>
+    <a href="#act-1" class="dock-item"><span class="dock-icon">📦</span><span>Karya</span></a>
+    <a href="#act-2" class="dock-item"><span class="dock-icon">🛠️</span><span>Skill</span></a>
+    <a href="#act-3" class="dock-item"><span class="dock-icon">🖼️</span><span>Galeri</span></a>
+    <a href="#act-5" class="dock-item"><span class="dock-icon">✉️</span><span>Kontak</span></a>
+  </nav>
+
+  <!-- COMMAND PALETTE -->
+  <dialog id="command-palette" class="command-palette">
+    <div class="cmd-header">
+      <span class="cmd-icon">⌘</span>
+      <input type="text" id="cmd-input" placeholder="Ketik perintah atau cari..." autocomplete="off">
+    </div>
+    <div id="cmd-list" class="cmd-list"></div>
+  </dialog>
+
+  <!-- PROJECT DIALOG -->
+  <dialog id="project-dialog" class="project-dialog">
+    <div class="dialog-content">
+      <button class="dialog-close" aria-label="Tutup">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+      <div class="dialog-media">
+        <div id="dialog-img" class="dialog-img"></div>
+      </div>
+      <div class="dialog-body">
+        <div id="dialog-meta" class="dialog-meta"></div>
+        <h3 id="dialog-title" class="dialog-title"></h3>
+        <p id="dialog-desc" class="dialog-desc"></p>
+        <div class="case-study">
+          <div class="case-block" id="case-challenge">
+            <div class="case-title">Tantangan</div>
+            <p id="dialog-challenge"></p>
+          </div>
+          <div class="case-block" id="case-solution">
+            <div class="case-title">Solusi</div>
+            <p id="dialog-solution"></p>
+          </div>
+          <div class="case-block" id="case-result">
+            <div class="case-title">Hasil</div>
+            <p id="dialog-result"></p>
+          </div>
+        </div>
+        <div class="dialog-tech">
+          <div class="dialog-tech-title">Teknologi</div>
+          <div id="dialog-tech" class="dialog-tech-tags"></div>
+        </div>
+        <div id="dialog-related" class="dialog-related"></div>
+        <div class="dialog-actions">
+          <a id="dialog-link" class="btn-secondary" target="_blank" rel="noopener">Lihat Kode</a>
+          <a id="dialog-demo" class="btn-primary" target="_blank" rel="noopener">Buka Demo</a>
+        </div>
       </div>
     </div>
-  </section>
+  </dialog>
 
-</main>
-
-<!-- ============ FOOTER ============ -->
-<footer class="site-footer">
-  <div class="footer-inner">
-    <div class="footer-brand">
-      <p class="footer-logo">Irkham<span class="logo-dot">.</span>dev</p>
-      <p class="footer-quote" data-i18n="footer.quote">ditulis dengan tinta &amp; kopi.</p>
-      <p class="footer-copy">© <span id="year">2026</span> Irkham Daffa Fahrezi · <span data-i18n="footer.built">HTML, CSS, JS, dan sedikit tinta.</span></p>
-    </div>
-
-    <div class="footer-actions">
-      <button class="footer-link" id="achievements-open" type="button">
-        <span aria-hidden="true">🏆</span> <span data-i18n="footer.achievements">Koleksi</span> <span id="ach-count">0/16</span>
-      </button>
-      <button class="footer-link" id="install-app" type="button" hidden>
-        <span aria-hidden="true">⬇</span> <span data-i18n="footer.install">Pasang aplikasi</span>
-      </button>
-      <a class="footer-link" href="cv/Irkham-Daffa-Fahrezi-CV.pdf" download="Irkham-Daffa-Fahrezi-CV.pdf">CV</a>
-      <a class="footer-link" href="#hero" data-i18n="footer.top">Kembali ke atas</a>
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <button class="lightbox-close" aria-label="Tutup">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+    <button class="lightbox-nav lightbox-prev" aria-label="Sebelumnya">‹</button>
+    <button class="lightbox-nav lightbox-next" aria-label="Berikutnya">›</button>
+    <div class="lightbox-content">
+      <div id="lightbox-img" class="lightbox-img"></div>
+      <div id="lightbox-caption" class="lightbox-caption"></div>
+      <button id="lightbox-case-btn" class="btn-ghost lightbox-case-btn" style="display:none;">Lihat Studi Kasus →</button>
     </div>
   </div>
-  <p class="footer-fineprint" data-i18n="footer.fineprint">Loop musik dibuat sendiri dengan numpy · tanpa framework · dibuat sambil belajar.</p>
-</footer>
 
-<button class="back-to-top" id="back-to-top" type="button" aria-label="Kembali ke atas" data-i18n-aria="footer.topAria">↑</button>
-
-<!-- ============ PROJECT MODAL ============ -->
-<dialog class="modal project-modal" id="project-modal" aria-labelledby="project-modal-title">
-  <div class="modal-card">
-    <button class="modal-close" id="project-modal-close" type="button" aria-label="Tutup detail proyek" data-i18n-aria="modal.close">×</button>
-    <div class="modal-media">
-      <img id="pm-image" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" width="1600" height="900" alt="" />
-      <span class="modal-chip" id="pm-category"></span>
+  <!-- STATUS BAR -->
+  <div id="status-bar" class="status-bar">
+    <div class="status-left">
+      <span class="status-item">main*</span>
+      <span class="status-item" id="xray-status">X-Ray: OFF</span>
     </div>
-    <div class="modal-content">
-      <p class="modal-kicker" id="pm-meta"></p>
-      <h2 id="project-modal-title"></h2>
-      <p class="modal-tagline" id="pm-tagline"></p>
-      <div class="modal-tags" id="pm-stack"></div>
-
-      <div class="case-grid">
-        <section>
-          <h3><span aria-hidden="true">✎</span> <span data-i18n="modal.background">Latar belakang</span></h3>
-          <p id="pm-background"></p>
-        </section>
-        <section>
-          <h3><span aria-hidden="true">⚡</span> <span data-i18n="modal.challenge">Tantangan</span></h3>
-          <p id="pm-challenge"></p>
-        </section>
-        <section>
-          <h3><span aria-hidden="true">🛠</span> <span data-i18n="modal.solution">Solusi</span></h3>
-          <p id="pm-solution"></p>
-        </section>
-        <section>
-          <h3><span aria-hidden="true">✦</span> <span data-i18n="modal.result">Hasil</span></h3>
-          <p id="pm-result"></p>
-        </section>
-      </div>
-
-      <dl class="modal-facts">
-        <div><dt data-i18n="modal.role">Peran</dt><dd id="pm-role"></dd></div>
-        <div><dt data-i18n="modal.year">Tahun</dt><dd id="pm-year"></dd></div>
-      </dl>
-
-      <div class="modal-links" id="pm-links"></div>
+    <div class="status-right">
+      <span class="status-item" id="status-projects">6 projects</span>
+      <span class="status-item" id="status-lang">ID</span>
+      <span class="status-item">UTF-8</span>
+      <span class="status-item" id="status-scroll">0%</span>
     </div>
   </div>
-</dialog>
 
-<!-- ============ LIGHTBOX ============ -->
-<dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-caption">
-  <button class="modal-close lightbox-close" id="lightbox-close" type="button" aria-label="Tutup foto" data-i18n-aria="lightbox.close">×</button>
-  <figure>
-    <img id="lightbox-image" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="" />
-    <figcaption id="lightbox-caption"></figcaption>
-  </figure>
-  <p class="lightbox-hint" data-i18n="lightbox.hint">Klik di luar foto untuk menutup</p>
-</dialog>
+  <!-- TOAST CONTAINER -->
+  <div id="toast-container" class="toast-container"></div>
 
-<!-- ============ ACHIEVEMENTS MODAL ============ -->
-<dialog class="modal achievements-modal" id="achievements-modal" aria-labelledby="ach-title">
-  <div class="modal-card modal-card--narrow">
-    <button class="modal-close" id="ach-close" type="button" aria-label="Tutup koleksi" data-i18n-aria="ach.close">×</button>
-    <h2 id="ach-title" data-i18n="ach.title">Koleksi Achievement</h2>
-    <p class="modal-tagline" data-i18n="ach.sub">Hal-hal kecil yang bisa kamu temukan di buku ini.</p>
-    <p class="ach-progress" id="ach-progress"></p>
-    <ul class="ach-list" id="ach-list"></ul>
-    <button class="text-btn ach-reset" id="ach-reset" type="button" data-i18n="ach.reset">Reset koleksi</button>
-  </div>
-</dialog>
-
-<!-- ============ ZEN BAR ============ -->
-<div class="zen-bar" id="zen-bar" hidden>
-  <span class="zen-label">🧘 <span data-i18n="doodle.zen">Zen</span></span>
-  <span class="zen-hint" data-i18n="doodle.zenHint">Mode Zen — semua UI disembunyikan. Tekan Esc untuk keluar.</span>
-  <button class="tool-btn" id="zen-exit" type="button" data-i18n="doodle.zenExit">Keluar (Esc)</button>
-</div>
-
-<!-- ============ AUDIO DOCK ============ -->
-<div class="audio-dock" id="audio-dock">
-  <button class="audio-fab" id="audio-fab" type="button" aria-expanded="false" aria-controls="audio-panel" aria-label="Pemutar musik" data-i18n-aria="audio.open">
-    <span aria-hidden="true">♪</span>
-  </button>
-  <div class="audio-panel" id="audio-panel" hidden>
-    <div class="audio-head">
-      <span class="audio-title" data-i18n="audio.title">Lo-fi Tinta</span>
-      <span class="audio-sub" data-i18n="audio.sub">loop orisinal 26 detik</span>
-    </div>
-    <div class="audio-row">
-      <button class="audio-btn" id="bgm-play" type="button" aria-label="Putar musik" data-i18n-aria="audio.play" aria-pressed="false">
-        <span class="bgm-icon" aria-hidden="true">▶</span>
-      </button>
-      <input class="audio-range" id="bgm-volume" type="range" min="0" max="100" value="35" aria-label="Volume musik" data-i18n-aria="audio.volume" />
-      <button class="audio-btn" id="sound-toggle" type="button" aria-label="Efek suara" data-i18n-aria="audio.sfx" aria-pressed="false">
-        <span class="sfx-icon" aria-hidden="true">🔇</span>
-      </button>
-    </div>
-    <div class="audio-row audio-row--extras">
-      <button class="audio-btn" id="haptics-toggle" type="button" aria-label="Getaran aktif" data-i18n-aria="haptics.on" aria-pressed="true">
-        <span class="haptics-icon" aria-hidden="true">📳</span>
-      </button>
-      <span class="audio-toggle-label" data-i18n="haptics.label">Getaran</span>
-    </div>
-    <p class="audio-hint" data-i18n="haptics.hint">Getaran pendek saat aksi berhasil.</p>
-    <p class="audio-hint" data-i18n="audio.hint">Musik dibuat sendiri, aman untuk telinga (semoga).</p>
-    <audio id="bgm" src="assets/audio/lofi-tinta.mp3" loop preload="none"></audio>
-  </div>
-</div>
-
-<div class="toast-stack" id="toast-stack" aria-live="polite"></div>
-
-<script>
-  /* Loader tidak boleh menunggu deferred JS di jaringan lambat. */
-  setTimeout(() => {
-    const loader = document.getElementById('loader');
-    if (!loader) return;
-    loader.classList.add('is-done');
-    document.body.classList.add('is-ready');
-    setTimeout(() => loader.remove(), 650);
-  }, 900);
-</script>
-
-<script>
-  /* S6 — noda kertas dibuat sebelum JS utama agar tidak menjadi LCP yang terlambat. */
-  (() => {
-    const sources = ['assets/img/stain-1.png', 'assets/img/stain-2.png'];
-    const spots = [
-      { top: '7%', left: '2%' },
-      { top: '9%', right: '3%' },
-      { bottom: '9%', left: '4%' },
-      { bottom: '13%', right: '2%' }
-    ].sort(() => Math.random() - 0.5);
-    const count = Math.random() < 0.5 ? 1 : 2;
-    for (let i = 0; i < count; i++) {
-      const stain = document.createElement('div');
-      stain.className = 'ink-stain';
-      stain.setAttribute('aria-hidden', 'true');
-      const size = Math.round(140 + Math.random() * 80);
-      stain.style.width = `${size}px`;
-      stain.style.height = `${size}px`;
-      stain.style.backgroundImage = `url("${sources[i % sources.length]}")`;
-      stain.style.opacity = (0.06 + Math.random() * 0.05).toFixed(2);
-      stain.style.transform = `rotate(${Math.round(-18 + Math.random() * 36)}deg)`;
-      const spot = spots[i];
-      if (spot.top) stain.style.top = spot.top;
-      if (spot.bottom) stain.style.bottom = spot.bottom;
-      if (spot.left) stain.style.left = spot.left;
-      if (spot.right) stain.style.right = spot.right;
-      document.body.append(stain);
-    }
-  })();
-</script>
-<script src="data.js" defer></script>
-<script src="script.js" defer></script>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>

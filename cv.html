@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV — Irkham Daffa Fahrezi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #F3EEE4; --text: #121417; --text2: #4A4D52; --accent: #F5B642; --border: #121417;
+      --font-head: 'Space Grotesk', sans-serif; --font-body: 'Inter', sans-serif; --font-mono: 'JetBrains Mono', monospace;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #0D1117; --text: #E6EDF3; --text2: #8B949E; --border: #30363D; }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: var(--font-body); background: var(--bg); color: var(--text); line-height: 1.6; padding: 2rem; max-width: 800px; margin: 0 auto; }
+    h1, h2, h3 { font-family: var(--font-head); font-weight: 700; }
+    h1 { font-size: 2.5rem; margin-bottom: 0.25rem; }
+    h2 { font-size: 1.25rem; margin-top: 2rem; margin-bottom: 1rem; border-bottom: 2px solid var(--accent); padding-bottom: 0.25rem; display: inline-block; }
+    .role { font-family: var(--font-mono); color: var(--accent); font-size: 0.9rem; margin-bottom: 1.5rem; }
+    .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.5rem; margin-bottom: 2rem; font-family: var(--font-mono); font-size: 0.85rem; }
+    .contact-grid a { color: var(--text); text-decoration: none; border-bottom: 1px dashed var(--border); }
+    .contact-grid a:hover { color: var(--accent); border-color: var(--accent); }
+    .project { margin-bottom: 1.5rem; padding-left: 1rem; border-left: 2px solid var(--border); }
+    .project-title { font-weight: 600; font-size: 1.05rem; }
+    .project-tech { font-family: var(--font-mono); font-size: 0.75rem; color: var(--text2); margin-bottom: 0.5rem; }
+    .project-desc { font-size: 0.9rem; color: var(--text2); }
+    .skills-list { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .skill-tag { font-family: var(--font-mono); font-size: 0.8rem; padding: 0.25rem 0.5rem; border: 1px solid var(--border); }
+    .footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--border); font-size: 0.8rem; color: var(--text2); text-align: center; font-family: var(--font-mono); }
+    @media print { body { padding: 0; max-width: 100%; } a { text-decoration: none; color: var(--text); } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Irkham Daffa Fahrezi</h1>
+    <div class="role">Siswa SMK · Web & Game Developer</div>
+    <div class="contact-grid">
+      <div>Email: <a href="mailto:email@irkhamdaffa74.com">email@irkhamdaffa74.com</a></div>
+      <div>GitHub: <a href="https://github.com/ikanbunterl">github.com/ikanbunterl</a></div>
+      <div>IG: <a href="https://instagram.com/someoneajahhh">@someoneajahhh</a></div>
+      <div>Web: <a href="https://ikanbunterl.github.io/portofolioo">ikanbunterl.github.io/portofolioo</a></div>
+    </div>
+  </header>
+
+  <section>
+    <h2>01 Profil</h2>
+    <p>Siswa SMK yang belajar mandiri di bidang pengembangan web, pembuatan game ringan, dan desain antarmuka. Fokus pada produk yang mudah dipakai dan memberi nilai nyata. Alat kerja utama: VS Code, Chrome DevTools, Git, GitHub Pages, Canvas API.</p>
+  </section>
+
+  <section>
+    <h2>02 Proyek Terpilih</h2>
+    
+    <div class="project">
+      <div class="project-title">Mafia Game</div>
+      <div class="project-tech">HTML · CSS · JavaScript · GitHub Pages</div>
+      <div class="project-desc">Game deduksi sosial berbasis browser. Merancang state machine peran, alur giliran malam–siang, log kejadian, dan UI pixel-art yang tetap terbaca di layar kecil.</div>
+    </div>
+
+    <div class="project">
+      <div class="project-title">DoodleLeap</div>
+      <div class="project-tech">Canvas API · JavaScript · Game Physics</div>
+      <div class="project-desc">Pemain menggambar pijakan tinta sendiri. Menangani fisika platform, combo bounce, tinta emas, serta lima mekanik baru: gunting, tinta tumpah, roket pensil, platform rapuh, dan penggaris geser.</div>
+    </div>
+
+    <div class="project">
+      <div class="project-title">Food Gacha</div>
+      <div class="project-tech">JavaScript · CSS · localStorage</div>
+      <div class="project-desc">Gacha kuliner dengan sistem rarity, pity counter, dan koleksi yang tersimpan di perangkat. Fokus pada animasi reveal yang ringan dan antarmuka 8-bit yang konsisten.</div>
+    </div>
+
+    <div class="project">
+      <div class="project-title">RNG Simulator</div>
+      <div class="project-tech">HTML · CSS · JavaScript</div>
+      <div class="project-desc">Simulator probabilitas dengan animasi roll, riwayat hasil, dan visual rarity. Dibuat untuk mengeksplorasi cara randomness terasa adil dan tetap seru.</div>
+    </div>
+
+    <div class="project">
+      <div class="project-title">Bot Kelas</div>
+      <div class="project-tech">Python · pygetwindow · JSON</div>
+      <div class="project-desc">Otomasi info kelas harian dari data JSON menjadi kartu pesan yang rapi dan konsisten, dengan template jadwal, seragam, piket, dan tugas.</div>
+    </div>
+
+    <div class="project">
+      <div class="project-title">Quotes Hari Ini</div>
+      <div class="project-tech">HTML · CSS · JavaScript · Vercel</div>
+      <div class="project-desc">Aplikasi web generator kutipan harian dengan tampilan bersih dan tombol salin cepat untuk dibagikan ke media sosial. Deployment otomatis via Vercel.</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>03 Keahlian</h2>
+    <div class="skills-list">
+      <span class="skill-tag">HTML5</span>
+      <span class="skill-tag">CSS3 & Responsive</span>
+      <span class="skill-tag">JavaScript</span>
+      <span class="skill-tag">Canvas API</span>
+      <span class="skill-tag">UI/UX Design</span>
+      <span class="skill-tag">Git & GitHub</span>
+      <span class="skill-tag">Python</span>
+      <span class="skill-tag">Ruby</span>
+      <span class="skill-tag">PHP</span>
+      <span class="skill-tag">Java</span>
+      <span class="skill-tag">Godot</span>
+      <span class="skill-tag">Lua</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>04 Pendidikan & Belajar</h2>
+    <p>SMK — sedang menempuh pendidikan. Fokus belajar mandiri pada pengembangan web, desain antarmuka, dan dasar ilmu komputer. Pernah mengeksplorasi Ruby, PHP, Java, Godot, dan Lua untuk memahami cara kerja berbagai alat.</p>
+  </section>
+
+  <section>
+    <h2>05 Status</h2>
+    <p>Terbuka untuk proyek freelance, magang, dan kolaborasi.</p>
+  </section>
+
+  <footer class="footer">
+    <p>“Lebih baik selesai daripada sempurna — lalu perbaiki besok.”</p>
+    <p>© 2026 Irkham Daffa Fahrezi</p>
+  </footer>
+</body>
+</html>
